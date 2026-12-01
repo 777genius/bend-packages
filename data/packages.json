@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:51:21.318Z",
+  "generated_at": "2026-12-01T07:16:49.598Z",
   "disclaimer": "Community catalog. Not affiliated with bendlang. Publication and file integrity do not establish compiler compatibility.",
   "packages": [
     {
@@ -18,7 +18,7 @@
       "name": "unsga3-bend",
       "repo": "AppSprout-dev/unsga3-bend",
       "url": "https://github.com/AppSprout-dev/unsga3-bend",
-      "description": "U-NSGA-III optimiser with constrained problems, on the hub as import unified-nsga-iii@0.2.2.0/lib.bend.",
+      "description": "U-NSGA-III optimiser with constrained problems, on the hub as import unified-nsga-iii@0.2.2.0/lib.bend; the 0.2.3 release documents custom problem evaluation and a consumer check on Bend 2.0.40 for Hub 0.2.3.0. The older pin remains until the new file checksum is independently verified.",
       "category": "packages",
       "source": "hub",
       "stars": 1,
@@ -30,8 +30,8 @@
         "owner": "jkbennitt"
       },
       "hub_stats": {
-        "popularity_rank": 109,
-        "recency_rank": 3
+        "popularity_rank": 110,
+        "recency_rank": 4
       },
       "hub": {
         "name": "unified-nsga-iii",
@@ -95,8 +95,8 @@
         "owner": "gouveags"
       },
       "hub_stats": {
-        "popularity_rank": 1396,
-        "recency_rank": 1320
+        "popularity_rank": 1397,
+        "recency_rank": 1321
       },
       "hub": {
         "name": "bend-openai-sdk",
@@ -126,8 +126,8 @@
         "owner": "gouveags"
       },
       "hub_stats": {
-        "popularity_rank": 1342,
-        "recency_rank": 1319
+        "popularity_rank": 1343,
+        "recency_rank": 1320
       },
       "hub": {
         "name": "bend-anthropic-sdk",
@@ -157,8 +157,8 @@
         "owner": "777genius"
       },
       "hub_stats": {
-        "popularity_rank": 1320,
-        "recency_rank": 1671
+        "popularity_rank": 1321,
+        "recency_rank": 1672
       },
       "hub": {
         "name": "bend-encoding",
@@ -188,8 +188,8 @@
         "owner": "777genius"
       },
       "hub_stats": {
-        "popularity_rank": 1312,
-        "recency_rank": 1674
+        "popularity_rank": 1313,
+        "recency_rank": 1675
       },
       "hub": {
         "name": "bend-scanner",
@@ -222,8 +222,8 @@
             "owner": ""
           },
           "hub_stats": {
-            "popularity_rank": 1648,
-            "recency_rank": 1643
+            "popularity_rank": 1649,
+            "recency_rank": 1644
           }
         }
       ],
@@ -237,8 +237,8 @@
         ]
       },
       "hub_stats": {
-        "popularity_rank": 1392,
-        "recency_rank": 1317
+        "popularity_rank": 1393,
+        "recency_rank": 1318
       },
       "hub": {
         "name": "bend-datetime",
@@ -268,8 +268,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 332,
-        "recency_rank": 479
+        "popularity_rank": 333,
+        "recency_rank": 480
       },
       "hub": {
         "name": "shake",
@@ -300,8 +300,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1673,
-        "recency_rank": 1669
+        "popularity_rank": 1674,
+        "recency_rank": 1670
       }
     },
     {
@@ -321,8 +321,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1591,
-        "recency_rank": 1560
+        "popularity_rank": 1592,
+        "recency_rank": 1561
       }
     },
     {
@@ -342,8 +342,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1663,
-        "recency_rank": 1659
+        "popularity_rank": 1664,
+        "recency_rank": 1660
       }
     },
     {
@@ -363,8 +363,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 411,
-        "recency_rank": 470
+        "popularity_rank": 412,
+        "recency_rank": 471
       },
       "hub": {
         "name": "emerging-eztoml",
@@ -398,8 +398,8 @@
         ]
       },
       "hub_stats": {
-        "popularity_rank": 328,
-        "recency_rank": 471
+        "popularity_rank": 329,
+        "recency_rank": 472
       },
       "hub": {
         "name": "ezjson",
@@ -430,8 +430,8 @@
         "owner": "FabianVegaA"
       },
       "hub_stats": {
-        "popularity_rank": 690,
-        "recency_rank": 632
+        "popularity_rank": 691,
+        "recency_rank": 633
       },
       "hub": {
         "name": "mylsm-lsm-store",
@@ -483,8 +483,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 324,
-        "recency_rank": 474
+        "popularity_rank": 325,
+        "recency_rank": 475
       },
       "hub": {
         "name": "ezhttp",
@@ -515,8 +515,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 510,
-        "recency_rank": 476
+        "popularity_rank": 511,
+        "recency_rank": 477
       },
       "hub": {
         "name": "emerging-ezaudio",
@@ -547,8 +547,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 508,
-        "recency_rank": 473
+        "popularity_rank": 509,
+        "recency_rank": 474
       },
       "hub": {
         "name": "emerging-ezimg",
@@ -579,8 +579,8 @@
         "owner": "Giulio2002"
       },
       "hub_stats": {
-        "popularity_rank": 1319,
-        "recency_rank": 1327
+        "popularity_rank": 1320,
+        "recency_rank": 1328
       },
       "hub": {
         "name": "bend-collections",
@@ -610,8 +610,8 @@
         "owner": "MuhDur"
       },
       "hub_stats": {
-        "popularity_rank": 288,
-        "recency_rank": 220
+        "popularity_rank": 289,
+        "recency_rank": 221
       },
       "hub": {
         "name": "bend-mathlib",
@@ -642,8 +642,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1535,
-        "recency_rank": 1486
+        "popularity_rank": 1536,
+        "recency_rank": 1487
       }
     },
     {
@@ -663,8 +663,8 @@
         "owner": "Lorenzobattistela"
       },
       "hub_stats": {
-        "popularity_rank": 1614,
-        "recency_rank": 1608
+        "popularity_rank": 1615,
+        "recency_rank": 1609
       },
       "hub": {
         "name": "bend-tensors",
@@ -716,8 +716,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1615,
-        "recency_rank": 1610
+        "popularity_rank": 1616,
+        "recency_rank": 1611
       }
     },
     {
@@ -725,7 +725,7 @@
       "name": "bend-kit",
       "repo": "paymog/bend-kit",
       "url": "https://github.com/paymog/bend-kit",
-      "description": "Independently published Bend 2 packages for codecs, collections, networking, storage, cryptography, services, proto3 codecs with typed protoc generation, and binary64 soft-float. Bytes import bend-kit-bytes@0.3.3.0/bytes.bend; HTTP import bend-kit-http@0.38.5.0/http.bend. The alpha project requires Bend 2.0.38 or newer and Bun 1.4.2 on macOS or Linux (including WSL); use the dependency pins of the receiving package when passing typed values.",
+      "description": "Independently published Bend 2 packages for codecs, collections, networking, storage, cryptography, services, proto3 codecs with typed protoc generation, and binary64 soft-float. Bytes import bend-kit-bytes@0.3.3.0/bytes.bend; HTTP import bend-kit-http@0.38.5.0/http.bend. The alpha project requires Bend 2.0.38 or newer and Bun 1.4.2 on macOS or Linux (including WSL); use the dependency pins of the receiving package when passing typed values; laws do not cover the C or JavaScript host effects.",
       "category": "packages",
       "source": "hub",
       "stars": 17,
@@ -741,7 +741,7 @@
           },
           "hub_stats": {
             "popularity_rank": 15,
-            "recency_rank": 16
+            "recency_rank": 17
           },
           "hub": {
             "name": "bend-kit-http",
@@ -764,7 +764,7 @@
       },
       "hub_stats": {
         "popularity_rank": 1,
-        "recency_rank": 102
+        "recency_rank": 103
       },
       "hub": {
         "name": "bend-kit-bytes",
@@ -798,8 +798,8 @@
             "owner": "PedroAVJ"
           },
           "hub_stats": {
-            "popularity_rank": 1499,
-            "recency_rank": 1437
+            "popularity_rank": 1500,
+            "recency_rank": 1438
           },
           "hub": {
             "name": "near-v-framework",
@@ -820,8 +820,8 @@
         "owner": "PedroAVJ"
       },
       "hub_stats": {
-        "popularity_rank": 1400,
-        "recency_rank": 1536
+        "popularity_rank": 1401,
+        "recency_rank": 1537
       },
       "hub": {
         "name": "near-architecture",
@@ -862,8 +862,8 @@
         "owner": "nbardy"
       },
       "hub_stats": {
-        "popularity_rank": 1610,
-        "recency_rank": 1602
+        "popularity_rank": 1611,
+        "recency_rank": 1603
       },
       "hub": {
         "name": "bend-lawful-stdlib",
@@ -893,8 +893,8 @@
         "owner": "FabianVegaA"
       },
       "hub_stats": {
-        "popularity_rank": 1521,
-        "recency_rank": 1468
+        "popularity_rank": 1522,
+        "recency_rank": 1469
       },
       "hub": {
         "name": "ber-core-store",
@@ -924,8 +924,8 @@
         "owner": "costamatheus97"
       },
       "hub_stats": {
-        "popularity_rank": 1560,
-        "recency_rank": 1515
+        "popularity_rank": 1561,
+        "recency_rank": 1516
       },
       "hub": {
         "name": "bend-parallel",
@@ -955,8 +955,8 @@
         "owner": "nohzafk"
       },
       "hub_stats": {
-        "popularity_rank": 1311,
-        "recency_rank": 1251
+        "popularity_rank": 1312,
+        "recency_rank": 1252
       },
       "hub": {
         "name": "bend-schema-lib",
@@ -986,8 +986,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1554,
-        "recency_rank": 1511
+        "popularity_rank": 1555,
+        "recency_rank": 1512
       }
     },
     {
@@ -1007,8 +1007,8 @@
         "owner": "subtleGradient"
       },
       "hub_stats": {
-        "popularity_rank": 1302,
-        "recency_rank": 1483
+        "popularity_rank": 1303,
+        "recency_rank": 1484
       },
       "hub": {
         "name": "bend-over-sqlite",
@@ -1038,8 +1038,8 @@
         "owner": "LucasGois1"
       },
       "hub_stats": {
-        "popularity_rank": 1390,
-        "recency_rank": 1315
+        "popularity_rank": 1391,
+        "recency_rank": 1316
       },
       "hub": {
         "name": "bend-trace-context",
@@ -1069,8 +1069,8 @@
         "owner": "nohzafk"
       },
       "hub_stats": {
-        "popularity_rank": 1405,
-        "recency_rank": 1328
+        "popularity_rank": 1406,
+        "recency_rank": 1329
       },
       "hub": {
         "name": "bend-csv-parser",
@@ -1125,8 +1125,8 @@
             "owner": "nuxyel"
           },
           "hub_stats": {
-            "popularity_rank": 301,
-            "recency_rank": 234
+            "popularity_rank": 302,
+            "recency_rank": 235
           },
           "hub": {
             "name": "bend-ml-tensor-gpu",
@@ -1149,8 +1149,8 @@
             "owner": "nuxyel"
           },
           "hub_stats": {
-            "popularity_rank": 531,
-            "recency_rank": 695
+            "popularity_rank": 532,
+            "recency_rank": 696
           },
           "hub": {
             "name": "bend-ml-binary-read",
@@ -1171,8 +1171,8 @@
         "owner": "nuxyel"
       },
       "hub_stats": {
-        "popularity_rank": 85,
-        "recency_rank": 235
+        "popularity_rank": 86,
+        "recency_rank": 236
       },
       "hub": {
         "name": "bend-ml-tensor-array",
@@ -1203,8 +1203,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1321,
-        "recency_rank": 1257
+        "popularity_rank": 1322,
+        "recency_rank": 1258
       }
     },
     {
@@ -1268,8 +1268,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1322,
-        "recency_rank": 1258
+        "popularity_rank": 1323,
+        "recency_rank": 1259
       }
     },
     {
@@ -1336,8 +1336,8 @@
             "owner": "Kaz9487"
           },
           "hub_stats": {
-            "popularity_rank": 410,
-            "recency_rank": 375
+            "popularity_rank": 411,
+            "recency_rank": 376
           },
           "hub": {
             "name": "stelliferous",
@@ -1359,8 +1359,8 @@
         "owner": "Kaz9487"
       },
       "hub_stats": {
-        "popularity_rank": 410,
-        "recency_rank": 375
+        "popularity_rank": 411,
+        "recency_rank": 376
       },
       "hub": {
         "name": "stelliferous",
@@ -1391,8 +1391,8 @@
         "owner": "Genarito"
       },
       "hub_stats": {
-        "popularity_rank": 1203,
-        "recency_rank": 1136
+        "popularity_rank": 1204,
+        "recency_rank": 1137
       },
       "hub": {
         "name": "bend-edit-distance",
@@ -1433,8 +1433,8 @@
         "owner": "aaaxn"
       },
       "hub_stats": {
-        "popularity_rank": 1176,
-        "recency_rank": 1113
+        "popularity_rank": 1177,
+        "recency_rank": 1114
       },
       "hub": {
         "name": "bendtorch-core",
@@ -1464,8 +1464,8 @@
         "owner": "ScottMoore0"
       },
       "hub_stats": {
-        "popularity_rank": 780,
-        "recency_rank": 821
+        "popularity_rank": 781,
+        "recency_rank": 822
       },
       "hub": {
         "name": "bend-osdev-bytes",
@@ -1498,8 +1498,8 @@
             "owner": "nicolas-abril"
           },
           "hub_stats": {
-            "popularity_rank": 1137,
-            "recency_rank": 1118
+            "popularity_rank": 1138,
+            "recency_rank": 1119
           },
           "hub": {
             "name": "gralha-ustar",
@@ -1520,8 +1520,8 @@
         "owner": "nicolas-abril"
       },
       "hub_stats": {
-        "popularity_rank": 662,
-        "recency_rank": 865
+        "popularity_rank": 663,
+        "recency_rank": 866
       },
       "hub": {
         "name": "gralha-text-scan",
@@ -1573,8 +1573,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1672,
-        "recency_rank": 1668
+        "popularity_rank": 1673,
+        "recency_rank": 1669
       }
     },
     {
@@ -1594,8 +1594,8 @@
         "owner": "aaaxn"
       },
       "hub_stats": {
-        "popularity_rank": 1001,
-        "recency_rank": 1050
+        "popularity_rank": 1002,
+        "recency_rank": 1051
       },
       "hub": {
         "name": "bend-visgraph",
@@ -1625,8 +1625,8 @@
         "owner": "adeerkhan"
       },
       "hub_stats": {
-        "popularity_rank": 815,
-        "recency_rank": 1036
+        "popularity_rank": 816,
+        "recency_rank": 1037
       },
       "hub": {
         "name": "mlbend-huggingface",
@@ -1656,8 +1656,8 @@
         "owner": "adeerkhan"
       },
       "hub_stats": {
-        "popularity_rank": 1002,
-        "recency_rank": 920
+        "popularity_rank": 1003,
+        "recency_rank": 921
       },
       "hub": {
         "name": "mlbend-datasets",
@@ -1687,8 +1687,8 @@
         "owner": "adeerkhan"
       },
       "hub_stats": {
-        "popularity_rank": 967,
-        "recency_rank": 1037
+        "popularity_rank": 968,
+        "recency_rank": 1038
       },
       "hub": {
         "name": "mlbend-metrics",
@@ -1740,8 +1740,8 @@
         "owner": "nuxyel"
       },
       "hub_stats": {
-        "popularity_rank": 412,
-        "recency_rank": 598
+        "popularity_rank": 413,
+        "recency_rank": 599
       },
       "hub": {
         "name": "bendtorch",
@@ -1782,8 +1782,8 @@
         "owner": "jonasporto"
       },
       "hub_stats": {
-        "popularity_rank": 749,
-        "recency_rank": 686
+        "popularity_rank": 750,
+        "recency_rank": 687
       },
       "hub": {
         "name": "element-html",
@@ -1857,8 +1857,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 505,
-        "recency_rank": 468
+        "popularity_rank": 506,
+        "recency_rank": 469
       },
       "hub": {
         "name": "bolt",
@@ -1902,7 +1902,7 @@
       "description": "Official formatting-only language server (full document, no diagnostics).",
       "category": "editors",
       "source": "git",
-      "stars": 26054,
+      "stars": 26085,
       "import": null
     },
     {
@@ -1966,8 +1966,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 413,
-        "recency_rank": 477
+        "popularity_rank": 414,
+        "recency_rank": 478
       },
       "hub": {
         "name": "snap",
@@ -1998,8 +1998,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1666,
-        "recency_rank": 1662
+        "popularity_rank": 1667,
+        "recency_rank": 1663
       }
     },
     {
@@ -2283,8 +2283,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1555,
-        "recency_rank": 1512
+        "popularity_rank": 1556,
+        "recency_rank": 1513
       }
     },
     {
@@ -2482,7 +2482,7 @@
       "description": "Mac menu-bar and phone companion for monitoring and routing terminal coding-agent sessions, with a Bend 2 routing core and proved safety laws; requires Apple Silicon and Bend 2.0.37.",
       "category": "tools",
       "source": "git",
-      "stars": 11,
+      "stars": 12,
       "import": null
     },
     {
@@ -2535,8 +2535,8 @@
         "owner": "viridale"
       },
       "hub_stats": {
-        "popularity_rank": 698,
-        "recency_rank": 640
+        "popularity_rank": 699,
+        "recency_rank": 641
       },
       "hub": {
         "name": "cli",
@@ -2590,7 +2590,7 @@
       "description": "Official development-only proof cache for --check-only using Bun; run the uncached compiler and --verdict before submission or merge.",
       "category": "tools",
       "source": "git",
-      "stars": 26054,
+      "stars": 26085,
       "import": null
     },
     {
@@ -2693,6 +2693,28 @@
       "import": null
     },
     {
+      "id": "awesome-hvm5bis-60ea9905",
+      "name": "hvm5bis",
+      "repo": "hhefesto/hvm5bis",
+      "url": "https://github.com/hhefesto/hvm5bis",
+      "description": "HVM4 interaction-calculus interpreter ported to Bend 2.0.39, with differential tests and kernel-checked arithmetic laws; the full interaction semantics are tested rather than proved, and licensing of the port is unresolved.",
+      "category": "tools",
+      "source": "git",
+      "stars": 0,
+      "import": null
+    },
+    {
+      "id": "awesome-mugen-7371f031",
+      "name": "mugen",
+      "repo": "hhefesto/mugen",
+      "url": "https://github.com/hhefesto/mugen",
+      "description": "Terminal AI chat with a persistent binary summary tree, local tools and subagents, using Claude Code or API-backed providers; the Nix build pins upstream Bend 2 and targets Linux x86-64 and ARM64.",
+      "category": "tools",
+      "source": "git",
+      "stars": 0,
+      "import": null
+    },
+    {
       "id": "nicolas-bend2-nix",
       "name": "nicolas-abril/bend2-nix",
       "repo": "nicolas-abril/bend2-nix",
@@ -2731,8 +2753,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 503,
-        "recency_rank": 466
+        "popularity_rank": 504,
+        "recency_rank": 467
       },
       "hub": {
         "name": "ezx",
@@ -2765,7 +2787,7 @@
       "description": "Installs verified Bend release archives on Linux and macOS (nix profile install github:bendlang/bend).",
       "category": "packaging",
       "source": "git",
-      "stars": 26054,
+      "stars": 26085,
       "import": null
     },
     {
@@ -2776,7 +2798,7 @@
       "description": "Language guide, also printed by bend guide.",
       "category": "learning",
       "source": "git",
-      "stars": 26054,
+      "stars": 26085,
       "import": null
     },
     {
@@ -2850,7 +2872,7 @@
       "name": "bend-tutorial",
       "repo": "Ivo-Balbaert/Bend-Tutorial",
       "url": "https://github.com/Ivo-Balbaert/Bend-Tutorial",
-      "description": "Bend hands-on tutorial for beginners coming from Python.",
+      "description": "Hands-on tutorial with code samples and exercises for beginners coming from Python; the upstream README documents testing with Bend 2.0.40.",
       "category": "learning",
       "source": "git",
       "stars": 6,
@@ -2934,6 +2956,28 @@
       "import": null
     },
     {
+      "id": "awesome-bend-2-http-server-74c9e45b",
+      "name": "Bend 2 HTTP server",
+      "repo": "",
+      "url": "https://builtwithbend.com/blog/bend-2-http-server",
+      "description": "Native socket-server and framework walkthrough with response checks on Linux x86-64, using Bend 2.0.39 for the official demo and 2.0.38 for Bendo; not a throughput or kernel-verification benchmark.",
+      "category": "learning",
+      "source": "git",
+      "stars": null,
+      "import": null
+    },
+    {
+      "id": "awesome-bend-2-package-imports-852375e5",
+      "name": "Bend 2 package imports",
+      "repo": "",
+      "url": "https://builtwithbend.com/blog/bend-2-package-imports",
+      "description": "Worked search, import, and result-checking exercise for a byte-to-hex function, tested with Bend 2.0.35 and 2.0.37 on Linux; not a survey of package compatibility.",
+      "category": "learning",
+      "source": "git",
+      "stars": null,
+      "import": null
+    },
+    {
       "id": "awesome-winning-is-impossible-27e09706",
       "name": "Winning Is Impossible",
       "repo": "bendlang/bend",
@@ -2941,7 +2985,7 @@
       "description": "2D game plus a proof the player cannot win.",
       "category": "demos",
       "source": "git",
-      "stars": 26054,
+      "stars": 26085,
       "import": null
     },
     {
@@ -2952,7 +2996,7 @@
       "description": "3D boss-fight demo.",
       "category": "demos",
       "source": "git",
-      "stars": 26054,
+      "stars": 26085,
       "import": null
     },
     {
@@ -2963,7 +3007,7 @@
       "description": "Deterministic multiplayer networking example.",
       "category": "demos",
       "source": "git",
-      "stars": 26054,
+      "stars": 26085,
       "import": null
     },
     {
@@ -3280,8 +3324,8 @@
         "owner": "nuxyel"
       },
       "hub_stats": {
-        "popularity_rank": 619,
-        "recency_rank": 583
+        "popularity_rank": 620,
+        "recency_rank": 584
       },
       "hub": {
         "name": "bend-ml-llama",
@@ -3443,8 +3487,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1667,
-        "recency_rank": 1663
+        "popularity_rank": 1668,
+        "recency_rank": 1664
       }
     },
     {
@@ -3464,8 +3508,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1668,
-        "recency_rank": 1664
+        "popularity_rank": 1669,
+        "recency_rank": 1665
       }
     },
     {
@@ -3485,8 +3529,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1705,
-        "recency_rank": 1703
+        "popularity_rank": 1706,
+        "recency_rank": 1704
       }
     },
     {
@@ -3506,8 +3550,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1664,
-        "recency_rank": 1660
+        "popularity_rank": 1665,
+        "recency_rank": 1661
       }
     },
     {
@@ -3527,8 +3571,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1733,
-        "recency_rank": 1733
+        "popularity_rank": 1734,
+        "recency_rank": 1734
       }
     },
     {
@@ -3548,8 +3592,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1711,
-        "recency_rank": 1709
+        "popularity_rank": 1712,
+        "recency_rank": 1710
       }
     },
     {
@@ -3569,8 +3613,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1678,
-        "recency_rank": 1676
+        "popularity_rank": 1679,
+        "recency_rank": 1677
       }
     },
     {
@@ -3590,8 +3634,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1691,
-        "recency_rank": 1689
+        "popularity_rank": 1692,
+        "recency_rank": 1690
       }
     },
     {
@@ -3611,8 +3655,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1695,
-        "recency_rank": 1693
+        "popularity_rank": 1696,
+        "recency_rank": 1694
       }
     },
     {
@@ -3632,8 +3676,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1756,
-        "recency_rank": 1756
+        "popularity_rank": 1757,
+        "recency_rank": 1757
       }
     },
     {
@@ -3653,8 +3697,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1750,
-        "recency_rank": 1750
+        "popularity_rank": 1751,
+        "recency_rank": 1751
       }
     },
     {
@@ -3674,8 +3718,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1647,
-        "recency_rank": 1721
+        "popularity_rank": 1648,
+        "recency_rank": 1722
       }
     },
     {
@@ -3695,8 +3739,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1704,
-        "recency_rank": 1702
+        "popularity_rank": 1705,
+        "recency_rank": 1703
       }
     },
     {
@@ -3728,8 +3772,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1601,
-        "recency_rank": 1589
+        "popularity_rank": 1602,
+        "recency_rank": 1590
       }
     },
     {
@@ -3750,8 +3794,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1546,
-        "recency_rank": 1499
+        "popularity_rank": 1547,
+        "recency_rank": 1500
       }
     },
     {
@@ -3772,8 +3816,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1537,
-        "recency_rank": 1488
+        "popularity_rank": 1538,
+        "recency_rank": 1489
       }
     },
     {
@@ -3794,8 +3838,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1539,
-        "recency_rank": 1490
+        "popularity_rank": 1540,
+        "recency_rank": 1491
       }
     },
     {
@@ -3816,8 +3860,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1334,
-        "recency_rank": 1492
+        "popularity_rank": 1335,
+        "recency_rank": 1493
       }
     },
     {
@@ -3838,8 +3882,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1541,
-        "recency_rank": 1494
+        "popularity_rank": 1542,
+        "recency_rank": 1495
       }
     },
     {
@@ -3860,8 +3904,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1509,
-        "recency_rank": 1456
+        "popularity_rank": 1510,
+        "recency_rank": 1457
       }
     },
     {
@@ -3882,8 +3926,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1510,
-        "recency_rank": 1457
+        "popularity_rank": 1511,
+        "recency_rank": 1458
       }
     },
     {
@@ -3904,8 +3948,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1517,
-        "recency_rank": 1464
+        "popularity_rank": 1518,
+        "recency_rank": 1465
       }
     },
     {
@@ -3926,8 +3970,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1515,
-        "recency_rank": 1462
+        "popularity_rank": 1516,
+        "recency_rank": 1463
       }
     },
     {
@@ -3948,8 +3992,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1518,
-        "recency_rank": 1465
+        "popularity_rank": 1519,
+        "recency_rank": 1466
       }
     },
     {
@@ -3970,8 +4014,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1488,
-        "recency_rank": 1423
+        "popularity_rank": 1489,
+        "recency_rank": 1424
       }
     },
     {
@@ -3992,8 +4036,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1487,
-        "recency_rank": 1422
+        "popularity_rank": 1488,
+        "recency_rank": 1423
       }
     },
     {
@@ -4014,8 +4058,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1384,
-        "recency_rank": 1312
+        "popularity_rank": 1385,
+        "recency_rank": 1313
       }
     },
     {
@@ -4036,8 +4080,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1389,
-        "recency_rank": 1314
+        "popularity_rank": 1390,
+        "recency_rank": 1315
       }
     },
     {
@@ -4058,8 +4102,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1339,
-        "recency_rank": 1271
+        "popularity_rank": 1340,
+        "recency_rank": 1272
       }
     },
     {
@@ -4080,8 +4124,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1331,
-        "recency_rank": 1265
+        "popularity_rank": 1332,
+        "recency_rank": 1266
       }
     },
     {
@@ -4102,8 +4146,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1282,
-        "recency_rank": 1212
+        "popularity_rank": 1283,
+        "recency_rank": 1213
       }
     },
     {
@@ -4124,8 +4168,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1059,
-        "recency_rank": 970
+        "popularity_rank": 1060,
+        "recency_rank": 971
       }
     },
     {
@@ -4146,8 +4190,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 958,
-        "recency_rank": 868
+        "popularity_rank": 959,
+        "recency_rank": 869
       }
     },
     {
@@ -4177,8 +4221,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1372,
-        "recency_rank": 1389
+        "popularity_rank": 1373,
+        "recency_rank": 1390
       }
     },
     {
@@ -4208,8 +4252,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 631,
-        "recency_rank": 594
+        "popularity_rank": 632,
+        "recency_rank": 595
       }
     },
     {
@@ -4239,8 +4283,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1401,
-        "recency_rank": 1322
+        "popularity_rank": 1402,
+        "recency_rank": 1323
       }
     },
     {
@@ -4270,8 +4314,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1344,
-        "recency_rank": 1325
+        "popularity_rank": 1345,
+        "recency_rank": 1326
       }
     },
     {
@@ -4301,8 +4345,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1300,
-        "recency_rank": 1323
+        "popularity_rank": 1301,
+        "recency_rank": 1324
       }
     },
     {
@@ -4332,8 +4376,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1345,
-        "recency_rank": 1326
+        "popularity_rank": 1346,
+        "recency_rank": 1327
       }
     },
     {
@@ -4363,8 +4407,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 630,
-        "recency_rank": 599
+        "popularity_rank": 631,
+        "recency_rank": 600
       }
     },
     {
@@ -4394,8 +4438,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 262,
-        "recency_rank": 190
+        "popularity_rank": 263,
+        "recency_rank": 191
       }
     },
     {
@@ -4425,8 +4469,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 479,
-        "recency_rank": 534
+        "popularity_rank": 480,
+        "recency_rank": 535
       }
     },
     {
@@ -4456,8 +4500,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 632,
-        "recency_rank": 591
+        "popularity_rank": 633,
+        "recency_rank": 592
       }
     },
     {
@@ -4487,8 +4531,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 628,
-        "recency_rank": 589
+        "popularity_rank": 629,
+        "recency_rank": 590
       }
     },
     {
@@ -4518,8 +4562,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 629,
-        "recency_rank": 590
+        "popularity_rank": 630,
+        "recency_rank": 591
       }
     },
     {
@@ -4549,8 +4593,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 651,
-        "recency_rank": 608
+        "popularity_rank": 652,
+        "recency_rank": 609
       }
     },
     {
@@ -4580,8 +4624,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 162,
-        "recency_rank": 56
+        "popularity_rank": 163,
+        "recency_rank": 57
       }
     },
     {
@@ -4611,8 +4655,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1035,
-        "recency_rank": 1197
+        "popularity_rank": 1036,
+        "recency_rank": 1198
       }
     },
     {
@@ -4642,8 +4686,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1443,
-        "recency_rank": 1365
+        "popularity_rank": 1444,
+        "recency_rank": 1366
       }
     },
     {
@@ -4673,8 +4717,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 73,
-        "recency_rank": 91
+        "popularity_rank": 74,
+        "recency_rank": 92
       }
     },
     {
@@ -4704,8 +4748,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 199,
-        "recency_rank": 344
+        "popularity_rank": 200,
+        "recency_rank": 345
       }
     },
     {
@@ -4735,8 +4779,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 118,
-        "recency_rank": 11
+        "popularity_rank": 119,
+        "recency_rank": 12
       }
     },
     {
@@ -4766,8 +4810,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 89,
-        "recency_rank": 97
+        "popularity_rank": 90,
+        "recency_rank": 98
       }
     },
     {
@@ -4798,7 +4842,7 @@
       },
       "hub_stats": {
         "popularity_rank": 7,
-        "recency_rank": 383
+        "recency_rank": 384
       }
     },
     {
@@ -4828,8 +4872,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 185,
-        "recency_rank": 82
+        "popularity_rank": 186,
+        "recency_rank": 83
       }
     },
     {
@@ -4859,8 +4903,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 795,
-        "recency_rank": 1220
+        "popularity_rank": 796,
+        "recency_rank": 1221
       }
     },
     {
@@ -4890,8 +4934,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 184,
-        "recency_rank": 80
+        "popularity_rank": 185,
+        "recency_rank": 81
       }
     },
     {
@@ -4921,8 +4965,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 107,
-        "recency_rank": 795
+        "popularity_rank": 108,
+        "recency_rank": 796
       }
     },
     {
@@ -4952,8 +4996,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 193,
-        "recency_rank": 100
+        "popularity_rank": 194,
+        "recency_rank": 101
       }
     },
     {
@@ -4984,7 +5028,7 @@
       },
       "hub_stats": {
         "popularity_rank": 34,
-        "recency_rank": 35
+        "recency_rank": 36
       }
     },
     {
@@ -5015,7 +5059,7 @@
       },
       "hub_stats": {
         "popularity_rank": 4,
-        "recency_rank": 95
+        "recency_rank": 96
       }
     },
     {
@@ -5045,8 +5089,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 163,
-        "recency_rank": 57
+        "popularity_rank": 164,
+        "recency_rank": 58
       }
     },
     {
@@ -5077,7 +5121,7 @@
       },
       "hub_stats": {
         "popularity_rank": 58,
-        "recency_rank": 367
+        "recency_rank": 368
       }
     },
     {
@@ -5108,7 +5152,7 @@
       },
       "hub_stats": {
         "popularity_rank": 11,
-        "recency_rank": 94
+        "recency_rank": 95
       }
     },
     {
@@ -5138,8 +5182,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1200,
-        "recency_rank": 1452
+        "popularity_rank": 1201,
+        "recency_rank": 1453
       }
     },
     {
@@ -5169,8 +5213,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 372,
-        "recency_rank": 319
+        "popularity_rank": 373,
+        "recency_rank": 320
       }
     },
     {
@@ -5201,7 +5245,7 @@
       },
       "hub_stats": {
         "popularity_rank": 25,
-        "recency_rank": 13
+        "recency_rank": 14
       }
     },
     {
@@ -5232,7 +5276,7 @@
       },
       "hub_stats": {
         "popularity_rank": 29,
-        "recency_rank": 88
+        "recency_rank": 89
       }
     },
     {
@@ -5263,7 +5307,7 @@
       },
       "hub_stats": {
         "popularity_rank": 45,
-        "recency_rank": 99
+        "recency_rank": 100
       }
     },
     {
@@ -5293,8 +5337,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 857,
-        "recency_rank": 1451
+        "popularity_rank": 858,
+        "recency_rank": 1452
       }
     },
     {
@@ -5325,7 +5369,7 @@
       },
       "hub_stats": {
         "popularity_rank": 22,
-        "recency_rank": 83
+        "recency_rank": 84
       }
     },
     {
@@ -5356,7 +5400,7 @@
       },
       "hub_stats": {
         "popularity_rank": 6,
-        "recency_rank": 92
+        "recency_rank": 93
       }
     },
     {
@@ -5386,8 +5430,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 116,
-        "recency_rank": 9
+        "popularity_rank": 117,
+        "recency_rank": 10
       }
     },
     {
@@ -5417,8 +5461,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 101,
-        "recency_rank": 394
+        "popularity_rank": 102,
+        "recency_rank": 395
       }
     },
     {
@@ -5448,8 +5492,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 112,
-        "recency_rank": 5
+        "popularity_rank": 113,
+        "recency_rank": 6
       }
     },
     {
@@ -5479,8 +5523,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 399,
-        "recency_rank": 363
+        "popularity_rank": 400,
+        "recency_rank": 364
       }
     },
     {
@@ -5510,8 +5554,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 182,
-        "recency_rank": 78
+        "popularity_rank": 183,
+        "recency_rank": 79
       }
     },
     {
@@ -5541,8 +5585,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 192,
-        "recency_rank": 96
+        "popularity_rank": 193,
+        "recency_rank": 97
       }
     },
     {
@@ -5572,8 +5616,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1446,
-        "recency_rank": 1370
+        "popularity_rank": 1447,
+        "recency_rank": 1371
       }
     },
     {
@@ -5604,7 +5648,7 @@
       },
       "hub_stats": {
         "popularity_rank": 62,
-        "recency_rank": 17
+        "recency_rank": 18
       }
     },
     {
@@ -5634,8 +5678,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 117,
-        "recency_rank": 10
+        "popularity_rank": 118,
+        "recency_rank": 11
       }
     },
     {
@@ -5665,8 +5709,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1011,
-        "recency_rank": 1477
+        "popularity_rank": 1012,
+        "recency_rank": 1478
       }
     },
     {
@@ -5696,8 +5740,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 125,
-        "recency_rank": 21
+        "popularity_rank": 126,
+        "recency_rank": 22
       }
     },
     {
@@ -5727,8 +5771,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 134,
-        "recency_rank": 32
+        "popularity_rank": 135,
+        "recency_rank": 33
       }
     },
     {
@@ -5758,8 +5802,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 104,
-        "recency_rank": 1
+        "popularity_rank": 105,
+        "recency_rank": 2
       }
     },
     {
@@ -5789,8 +5833,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 190,
-        "recency_rank": 90
+        "popularity_rank": 191,
+        "recency_rank": 91
       }
     },
     {
@@ -5820,8 +5864,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 183,
-        "recency_rank": 79
+        "popularity_rank": 184,
+        "recency_rank": 80
       }
     },
     {
@@ -5851,8 +5895,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1016,
-        "recency_rank": 1234
+        "popularity_rank": 1017,
+        "recency_rank": 1235
       }
     },
     {
@@ -5882,8 +5926,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 135,
-        "recency_rank": 33
+        "popularity_rank": 136,
+        "recency_rank": 34
       }
     },
     {
@@ -5913,8 +5957,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 180,
-        "recency_rank": 76
+        "popularity_rank": 181,
+        "recency_rank": 77
       }
     },
     {
@@ -5944,8 +5988,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 678,
-        "recency_rank": 1248
+        "popularity_rank": 679,
+        "recency_rank": 1249
       }
     },
     {
@@ -5975,8 +6019,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 110,
-        "recency_rank": 779
+        "popularity_rank": 111,
+        "recency_rank": 780
       }
     },
     {
@@ -6006,8 +6050,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 889,
-        "recency_rank": 1301
+        "popularity_rank": 890,
+        "recency_rank": 1302
       }
     },
     {
@@ -6037,8 +6081,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 111,
-        "recency_rank": 4
+        "popularity_rank": 112,
+        "recency_rank": 5
       }
     },
     {
@@ -6069,7 +6113,7 @@
       },
       "hub_stats": {
         "popularity_rank": 20,
-        "recency_rank": 334
+        "recency_rank": 335
       }
     },
     {
@@ -6099,8 +6143,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 115,
-        "recency_rank": 8
+        "popularity_rank": 116,
+        "recency_rank": 9
       }
     },
     {
@@ -6130,8 +6174,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 105,
-        "recency_rank": 2
+        "popularity_rank": 106,
+        "recency_rank": 3
       }
     },
     {
@@ -6161,8 +6205,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 165,
-        "recency_rank": 60
+        "popularity_rank": 166,
+        "recency_rank": 61
       }
     },
     {
@@ -6192,8 +6236,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 120,
-        "recency_rank": 14
+        "popularity_rank": 121,
+        "recency_rank": 15
       }
     },
     {
@@ -6223,8 +6267,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 138,
-        "recency_rank": 34
+        "popularity_rank": 139,
+        "recency_rank": 35
       }
     },
     {
@@ -6254,8 +6298,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 191,
-        "recency_rank": 93
+        "popularity_rank": 192,
+        "recency_rank": 94
       }
     },
     {
@@ -6285,8 +6329,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 186,
-        "recency_rank": 84
+        "popularity_rank": 187,
+        "recency_rank": 85
       }
     },
     {
@@ -6316,8 +6360,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 164,
-        "recency_rank": 59
+        "popularity_rank": 165,
+        "recency_rank": 60
       }
     },
     {
@@ -6348,7 +6392,7 @@
       },
       "hub_stats": {
         "popularity_rank": 19,
-        "recency_rank": 41
+        "recency_rank": 42
       }
     },
     {
@@ -6379,7 +6423,7 @@
       },
       "hub_stats": {
         "popularity_rank": 64,
-        "recency_rank": 143
+        "recency_rank": 144
       }
     },
     {
@@ -6409,8 +6453,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1093,
-        "recency_rank": 1527
+        "popularity_rank": 1094,
+        "recency_rank": 1528
       }
     },
     {
@@ -6440,8 +6484,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 817,
-        "recency_rank": 1432
+        "popularity_rank": 818,
+        "recency_rank": 1433
       }
     },
     {
@@ -6471,8 +6515,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 114,
-        "recency_rank": 7
+        "popularity_rank": 115,
+        "recency_rank": 8
       }
     },
     {
@@ -6502,8 +6546,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 151,
-        "recency_rank": 42
+        "popularity_rank": 152,
+        "recency_rank": 43
       }
     },
     {
@@ -6534,7 +6578,7 @@
       },
       "hub_stats": {
         "popularity_rank": 24,
-        "recency_rank": 44
+        "recency_rank": 45
       }
     },
     {
@@ -6565,7 +6609,7 @@
       },
       "hub_stats": {
         "popularity_rank": 41,
-        "recency_rank": 58
+        "recency_rank": 59
       }
     },
     {
@@ -6595,8 +6639,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 271,
-        "recency_rank": 203
+        "popularity_rank": 272,
+        "recency_rank": 204
       }
     },
     {
@@ -6626,8 +6670,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 150,
-        "recency_rank": 448
+        "popularity_rank": 151,
+        "recency_rank": 449
       }
     },
     {
@@ -6657,8 +6701,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 969,
-        "recency_rank": 877
+        "popularity_rank": 970,
+        "recency_rank": 878
       }
     },
     {
@@ -6688,8 +6732,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 443,
-        "recency_rank": 415
+        "popularity_rank": 444,
+        "recency_rank": 416
       }
     },
     {
@@ -6719,8 +6763,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1612,
-        "recency_rank": 1605
+        "popularity_rank": 1613,
+        "recency_rank": 1606
       }
     },
     {
@@ -6750,8 +6794,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1352,
-        "recency_rank": 1283
+        "popularity_rank": 1353,
+        "recency_rank": 1284
       }
     },
     {
@@ -6781,8 +6825,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1120,
-        "recency_rank": 1130
+        "popularity_rank": 1121,
+        "recency_rank": 1131
       }
     },
     {
@@ -6812,8 +6856,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 722,
-        "recency_rank": 915
+        "popularity_rank": 723,
+        "recency_rank": 916
       }
     },
     {
@@ -6843,8 +6887,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1272,
-        "recency_rank": 1285
+        "popularity_rank": 1273,
+        "recency_rank": 1286
       }
     },
     {
@@ -6874,8 +6918,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 300,
-        "recency_rank": 233
+        "popularity_rank": 301,
+        "recency_rank": 234
       }
     },
     {
@@ -6905,8 +6949,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 569,
-        "recency_rank": 528
+        "popularity_rank": 570,
+        "recency_rank": 529
       }
     },
     {
@@ -6936,8 +6980,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1434,
-        "recency_rank": 1591
+        "popularity_rank": 1435,
+        "recency_rank": 1592
       }
     },
     {
@@ -6967,8 +7011,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1433,
-        "recency_rank": 1581
+        "popularity_rank": 1434,
+        "recency_rank": 1582
       }
     },
     {
@@ -6998,8 +7042,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1258,
-        "recency_rank": 1595
+        "popularity_rank": 1259,
+        "recency_rank": 1596
       }
     },
     {
@@ -7029,8 +7073,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1259,
-        "recency_rank": 1582
+        "popularity_rank": 1260,
+        "recency_rank": 1583
       }
     },
     {
@@ -7060,8 +7104,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1381,
-        "recency_rank": 1592
+        "popularity_rank": 1382,
+        "recency_rank": 1593
       }
     },
     {
@@ -7091,8 +7135,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 926,
-        "recency_rank": 819
+        "popularity_rank": 927,
+        "recency_rank": 820
       }
     },
     {
@@ -7122,8 +7166,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1061,
-        "recency_rank": 971
+        "popularity_rank": 1062,
+        "recency_rank": 972
       }
     },
     {
@@ -7153,8 +7197,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 988,
-        "recency_rank": 897
+        "popularity_rank": 989,
+        "recency_rank": 898
       }
     },
     {
@@ -7184,8 +7228,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1060,
-        "recency_rank": 1055
+        "popularity_rank": 1061,
+        "recency_rank": 1056
       }
     },
     {
@@ -7215,8 +7259,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1172,
-        "recency_rank": 1107
+        "popularity_rank": 1173,
+        "recency_rank": 1108
       }
     },
     {
@@ -7246,8 +7290,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 961,
-        "recency_rank": 872
+        "popularity_rank": 962,
+        "recency_rank": 873
       }
     },
     {
@@ -7277,8 +7321,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 819,
-        "recency_rank": 900
+        "popularity_rank": 820,
+        "recency_rank": 901
       }
     },
     {
@@ -7308,8 +7352,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 960,
-        "recency_rank": 871
+        "popularity_rank": 961,
+        "recency_rank": 872
       }
     },
     {
@@ -7339,8 +7383,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1133,
-        "recency_rank": 1106
+        "popularity_rank": 1134,
+        "recency_rank": 1107
       }
     },
     {
@@ -7370,8 +7414,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 959,
-        "recency_rank": 870
+        "popularity_rank": 960,
+        "recency_rank": 871
       }
     },
     {
@@ -7401,8 +7445,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1082,
-        "recency_rank": 1108
+        "popularity_rank": 1083,
+        "recency_rank": 1109
       }
     },
     {
@@ -7432,8 +7476,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 855,
-        "recency_rank": 869
+        "popularity_rank": 856,
+        "recency_rank": 870
       }
     },
     {
@@ -7463,8 +7507,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 788,
-        "recency_rank": 895
+        "popularity_rank": 789,
+        "recency_rank": 896
       }
     },
     {
@@ -7494,8 +7538,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 728,
-        "recency_rank": 894
+        "popularity_rank": 729,
+        "recency_rank": 895
       }
     },
     {
@@ -7525,8 +7569,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 821,
-        "recency_rank": 974
+        "popularity_rank": 822,
+        "recency_rank": 975
       }
     },
     {
@@ -7556,8 +7600,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1023,
-        "recency_rank": 1059
+        "popularity_rank": 1024,
+        "recency_rank": 1060
       }
     },
     {
@@ -7587,8 +7631,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 903,
-        "recency_rank": 972
+        "popularity_rank": 904,
+        "recency_rank": 973
       }
     },
     {
@@ -7618,8 +7662,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 925,
-        "recency_rank": 818
+        "popularity_rank": 926,
+        "recency_rank": 819
       }
     },
     {
@@ -7649,8 +7693,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1021,
-        "recency_rank": 1057
+        "popularity_rank": 1022,
+        "recency_rank": 1058
       }
     },
     {
@@ -7680,8 +7724,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 904,
-        "recency_rank": 973
+        "popularity_rank": 905,
+        "recency_rank": 974
       }
     },
     {
@@ -7711,8 +7755,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 727,
-        "recency_rank": 898
+        "popularity_rank": 728,
+        "recency_rank": 899
       }
     },
     {
@@ -7742,8 +7786,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 872,
-        "recency_rank": 896
+        "popularity_rank": 873,
+        "recency_rank": 897
       }
     },
     {
@@ -7773,8 +7817,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 679,
-        "recency_rank": 904
+        "popularity_rank": 680,
+        "recency_rank": 905
       }
     },
     {
@@ -7804,8 +7848,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 681,
-        "recency_rank": 903
+        "popularity_rank": 682,
+        "recency_rank": 904
       }
     },
     {
@@ -7835,8 +7879,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1346,
-        "recency_rank": 1484
+        "popularity_rank": 1347,
+        "recency_rank": 1485
       }
     },
     {
@@ -7866,8 +7910,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 886,
-        "recency_rank": 768
+        "popularity_rank": 887,
+        "recency_rank": 769
       }
     },
     {
@@ -7897,8 +7941,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1261,
-        "recency_rank": 1276
+        "popularity_rank": 1262,
+        "recency_rank": 1277
       }
     },
     {
@@ -7928,8 +7972,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 79,
-        "recency_rank": 199
+        "popularity_rank": 69,
+        "recency_rank": 200
       }
     },
     {
@@ -7959,8 +8003,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 97,
-        "recency_rank": 198
+        "popularity_rank": 80,
+        "recency_rank": 199
       }
     },
     {
@@ -7968,14 +8012,14 @@
       "name": "bend-quant-risk",
       "repo": "",
       "url": "https://hub.bend-lang.com/n/bend-quant-risk",
-      "description": "Factor model transformations, out-of-sample risk evaluation, fundamental factor models & covariance estimation (Ledoit-Wolf, DCC, STVU, Newey-West/Cohen HAC, Cai clustering, causal log-MAD winsorization, multi-region linking, currency rebasing), and statistical factor models (PCA/SVD, subspace iteration, PPCA, RMT shrinkage, Bai-Ng, Procrustes alignment) with 41 proved structural symmetry, strict causality, no-lookahead, parallel-equivalence, and dimension-guard laws. Source: https://github.com/robinmarin/bend-quant/tree/main/risk",
+      "description": "Factor model transformations, out-of-sample risk evaluation, fundamental factor models & covariance estimation (Ledoit-Wolf, DCC, STVU, Newey-West/Cohen HAC, Cai clustering, causal log-MAD winsorization, multi-region linking, currency rebasing, single-pass causal rolling fundamental & push-out hybrid models), and statistical factor models (PCA/SVD, subspace iteration, PPCA, RMT shrinkage, Bai-Ng, Procrustes alignment) with 51 proved structural symmetry, strict causality, no-lookahead, parallel-equivalence, and dimension-guard laws. Source: https://github.com/robinmarin/bend-quant/tree/main/risk",
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import bend-quant-risk@0.1.1.0/publish.bend as Publish",
+      "import": "import bend-quant-risk@0.1.2.0/publish.bend as Publish",
       "publication": {
-        "package": "bend-quant-risk@0.1.1.0",
-        "hash": "0xcb0ff1755a0a8548a14bd336933147b3",
+        "package": "bend-quant-risk@0.1.2.0",
+        "hash": "0x2ab95cf30358a593b53d53d685a4ab28",
         "entry": "publish.bend",
         "owner": "robinmarin"
       },
@@ -7983,15 +8027,15 @@
         "name": "bend-quant-risk",
         "owner": "robinmarin",
         "latest": {
-          "version": "0.1.1.0",
-          "hash": "0xcb0ff1755a0a8548a14bd336933147b3",
+          "version": "0.1.2.0",
+          "hash": "0x2ab95cf30358a593b53d53d685a4ab28",
           "entry": "publish.bend",
-          "description": "Factor model transformations, out-of-sample risk evaluation, fundamental factor models & covariance estimation (Ledoit-Wolf, DCC, STVU, Newey-West/Cohen HAC, Cai clustering, causal log-MAD winsorization, multi-region linking, currency rebasing), and statistical factor models (PCA/SVD, subspace iteration, PPCA, RMT shrinkage, Bai-Ng, Procrustes alignment) with 41 proved structural symmetry, strict causality, no-lookahead, parallel-equivalence, and dimension-guard laws. Source: https://github.com/robinmarin/bend-quant/tree/main/risk"
+          "description": "Factor model transformations, out-of-sample risk evaluation, fundamental factor models & covariance estimation (Ledoit-Wolf, DCC, STVU, Newey-West/Cohen HAC, Cai clustering, causal log-MAD winsorization, multi-region linking, currency rebasing, single-pass causal rolling fundamental & push-out hybrid models), and statistical factor models (PCA/SVD, subspace iteration, PPCA, RMT shrinkage, Bai-Ng, Procrustes alignment) with 51 proved structural symmetry, strict causality, no-lookahead, parallel-equivalence, and dimension-guard laws. Source: https://github.com/robinmarin/bend-quant/tree/main/risk"
         }
       },
       "hub_stats": {
-        "popularity_rank": 266,
-        "recency_rank": 196
+        "popularity_rank": 98,
+        "recency_rank": 1
       }
     },
     {
@@ -8021,8 +8065,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 364,
-        "recency_rank": 306
+        "popularity_rank": 365,
+        "recency_rank": 307
       }
     },
     {
@@ -8052,8 +8096,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 513,
-        "recency_rank": 610
+        "popularity_rank": 514,
+        "recency_rank": 611
       }
     },
     {
@@ -8083,8 +8127,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 649,
-        "recency_rank": 606
+        "popularity_rank": 650,
+        "recency_rank": 607
       }
     },
     {
@@ -8114,8 +8158,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 970,
-        "recency_rank": 937
+        "popularity_rank": 971,
+        "recency_rank": 938
       }
     },
     {
@@ -8145,8 +8189,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 814,
-        "recency_rank": 769
+        "popularity_rank": 815,
+        "recency_rank": 770
       }
     },
     {
@@ -8176,8 +8220,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 99,
-        "recency_rank": 205
+        "popularity_rank": 100,
+        "recency_rank": 206
       }
     },
     {
@@ -8207,8 +8251,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 865,
-        "recency_rank": 876
+        "popularity_rank": 866,
+        "recency_rank": 877
       }
     },
     {
@@ -8238,8 +8282,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 719,
-        "recency_rank": 653
+        "popularity_rank": 720,
+        "recency_rank": 654
       }
     },
     {
@@ -8269,8 +8313,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 718,
-        "recency_rank": 652
+        "popularity_rank": 719,
+        "recency_rank": 653
       }
     },
     {
@@ -8300,8 +8344,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 653,
-        "recency_rank": 611
+        "popularity_rank": 654,
+        "recency_rank": 612
       }
     },
     {
@@ -8331,8 +8375,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 622,
-        "recency_rank": 654
+        "popularity_rank": 623,
+        "recency_rank": 655
       }
     },
     {
@@ -8362,8 +8406,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1210,
-        "recency_rank": 1543
+        "popularity_rank": 1211,
+        "recency_rank": 1544
       }
     },
     {
@@ -8393,8 +8437,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1047,
-        "recency_rank": 955
+        "popularity_rank": 1048,
+        "recency_rank": 956
       }
     },
     {
@@ -8424,8 +8468,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 641,
-        "recency_rank": 597
+        "popularity_rank": 642,
+        "recency_rank": 598
       }
     },
     {
@@ -8455,8 +8499,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 640,
-        "recency_rank": 596
+        "popularity_rank": 641,
+        "recency_rank": 597
       }
     },
     {
@@ -8486,8 +8530,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 639,
-        "recency_rank": 595
+        "popularity_rank": 640,
+        "recency_rank": 596
       }
     },
     {
@@ -8517,8 +8561,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 360,
-        "recency_rank": 299
+        "popularity_rank": 361,
+        "recency_rank": 300
       }
     },
     {
@@ -8548,8 +8592,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 964,
-        "recency_rank": 875
+        "popularity_rank": 965,
+        "recency_rank": 876
       }
     },
     {
@@ -8579,8 +8623,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 615,
-        "recency_rank": 704
+        "popularity_rank": 616,
+        "recency_rank": 705
       }
     },
     {
@@ -8610,8 +8654,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 614,
-        "recency_rank": 699
+        "popularity_rank": 615,
+        "recency_rank": 700
       }
     },
     {
@@ -8641,8 +8685,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 496,
-        "recency_rank": 659
+        "popularity_rank": 497,
+        "recency_rank": 660
       }
     },
     {
@@ -8672,8 +8716,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 747,
-        "recency_rank": 683
+        "popularity_rank": 748,
+        "recency_rank": 684
       }
     },
     {
@@ -8703,8 +8747,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 655,
-        "recency_rank": 688
+        "popularity_rank": 656,
+        "recency_rank": 689
       }
     },
     {
@@ -8734,8 +8778,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 723,
-        "recency_rank": 656
+        "popularity_rank": 724,
+        "recency_rank": 657
       }
     },
     {
@@ -8765,8 +8809,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 767,
-        "recency_rank": 698
+        "popularity_rank": 768,
+        "recency_rank": 699
       }
     },
     {
@@ -8796,8 +8840,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 616,
-        "recency_rank": 705
+        "popularity_rank": 617,
+        "recency_rank": 706
       }
     },
     {
@@ -8827,8 +8871,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 558,
-        "recency_rank": 689
+        "popularity_rank": 559,
+        "recency_rank": 690
       }
     },
     {
@@ -8858,8 +8902,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 654,
-        "recency_rank": 684
+        "popularity_rank": 655,
+        "recency_rank": 685
       }
     },
     {
@@ -8889,8 +8933,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 546,
-        "recency_rank": 703
+        "popularity_rank": 547,
+        "recency_rank": 704
       }
     },
     {
@@ -8920,8 +8964,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 636,
-        "recency_rank": 657
+        "popularity_rank": 637,
+        "recency_rank": 658
       }
     },
     {
@@ -8951,8 +8995,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 545,
-        "recency_rank": 658
+        "popularity_rank": 546,
+        "recency_rank": 659
       }
     },
     {
@@ -8982,8 +9026,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 845,
-        "recency_rank": 956
+        "popularity_rank": 846,
+        "recency_rank": 957
       }
     },
     {
@@ -9013,8 +9057,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 504,
-        "recency_rank": 467
+        "popularity_rank": 505,
+        "recency_rank": 468
       }
     },
     {
@@ -9044,8 +9088,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 506,
-        "recency_rank": 469
+        "popularity_rank": 507,
+        "recency_rank": 470
       }
     },
     {
@@ -9075,8 +9119,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1187,
-        "recency_rank": 1124
+        "popularity_rank": 1188,
+        "recency_rank": 1125
       }
     },
     {
@@ -9106,8 +9150,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 885,
-        "recency_rank": 1127
+        "popularity_rank": 886,
+        "recency_rank": 1128
       }
     },
     {
@@ -9137,8 +9181,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 752,
-        "recency_rank": 863
+        "popularity_rank": 753,
+        "recency_rank": 864
       }
     },
     {
@@ -9168,8 +9212,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 853,
-        "recency_rank": 861
+        "popularity_rank": 854,
+        "recency_rank": 862
       }
     },
     {
@@ -9199,8 +9243,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1026,
-        "recency_rank": 1126
+        "popularity_rank": 1027,
+        "recency_rank": 1127
       }
     },
     {
@@ -9230,8 +9274,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 852,
-        "recency_rank": 860
+        "popularity_rank": 853,
+        "recency_rank": 861
       }
     },
     {
@@ -9261,8 +9305,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 108,
-        "recency_rank": 250
+        "popularity_rank": 109,
+        "recency_rank": 251
       }
     },
     {
@@ -9292,8 +9336,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 312,
-        "recency_rank": 249
+        "popularity_rank": 313,
+        "recency_rank": 250
       }
     },
     {
@@ -9323,8 +9367,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 990,
-        "recency_rank": 1047
+        "popularity_rank": 991,
+        "recency_rank": 1048
       }
     },
     {
@@ -9354,8 +9398,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1125,
-        "recency_rank": 1046
+        "popularity_rank": 1126,
+        "recency_rank": 1047
       }
     },
     {
@@ -9385,8 +9429,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 772,
-        "recency_rank": 862
+        "popularity_rank": 773,
+        "recency_rank": 863
       }
     },
     {
@@ -9416,8 +9460,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 850,
-        "recency_rank": 858
+        "popularity_rank": 851,
+        "recency_rank": 859
       }
     },
     {
@@ -9447,8 +9491,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 851,
-        "recency_rank": 859
+        "popularity_rank": 852,
+        "recency_rank": 860
       }
     },
     {
@@ -9478,8 +9522,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1188,
-        "recency_rank": 1125
+        "popularity_rank": 1189,
+        "recency_rank": 1126
       }
     },
     {
@@ -9509,8 +9553,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 954,
-        "recency_rank": 856
+        "popularity_rank": 955,
+        "recency_rank": 857
       }
     },
     {
@@ -9540,8 +9584,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 849,
-        "recency_rank": 857
+        "popularity_rank": 850,
+        "recency_rank": 858
       }
     },
     {
@@ -9571,8 +9615,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 793,
-        "recency_rank": 864
+        "popularity_rank": 794,
+        "recency_rank": 865
       }
     },
     {
@@ -9602,8 +9646,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 339,
-        "recency_rank": 311
+        "popularity_rank": 340,
+        "recency_rank": 312
       }
     },
     {
@@ -9633,8 +9677,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 338,
-        "recency_rank": 310
+        "popularity_rank": 339,
+        "recency_rank": 311
       }
     },
     {
@@ -9664,8 +9708,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 340,
-        "recency_rank": 312
+        "popularity_rank": 341,
+        "recency_rank": 313
       }
     },
     {
@@ -9695,8 +9739,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 174,
-        "recency_rank": 316
+        "popularity_rank": 175,
+        "recency_rank": 317
       }
     },
     {
@@ -9726,8 +9770,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 341,
-        "recency_rank": 305
+        "popularity_rank": 342,
+        "recency_rank": 306
       }
     },
     {
@@ -9757,8 +9801,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 369,
-        "recency_rank": 314
+        "popularity_rank": 370,
+        "recency_rank": 315
       }
     },
     {
@@ -9788,8 +9832,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 136,
-        "recency_rank": 274
+        "popularity_rank": 137,
+        "recency_rank": 275
       }
     },
     {
@@ -9819,8 +9863,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 368,
-        "recency_rank": 313
+        "popularity_rank": 369,
+        "recency_rank": 314
       }
     },
     {
@@ -9850,8 +9894,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 175,
-        "recency_rank": 317
+        "popularity_rank": 176,
+        "recency_rank": 318
       }
     },
     {
@@ -9881,8 +9925,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 370,
-        "recency_rank": 315
+        "popularity_rank": 371,
+        "recency_rank": 316
       }
     },
     {
@@ -9912,8 +9956,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 145,
-        "recency_rank": 275
+        "popularity_rank": 146,
+        "recency_rank": 276
       }
     },
     {
@@ -9943,8 +9987,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 486,
-        "recency_rank": 638
+        "popularity_rank": 487,
+        "recency_rank": 639
       }
     },
     {
@@ -9974,8 +10018,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 551,
-        "recency_rank": 637
+        "popularity_rank": 552,
+        "recency_rank": 638
       }
     },
     {
@@ -10005,8 +10049,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 694,
-        "recency_rank": 635
+        "popularity_rank": 695,
+        "recency_rank": 636
       }
     },
     {
@@ -10036,8 +10080,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 695,
-        "recency_rank": 636
+        "popularity_rank": 696,
+        "recency_rank": 637
       }
     },
     {
@@ -10067,8 +10111,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 457,
-        "recency_rank": 639
+        "popularity_rank": 458,
+        "recency_rank": 640
       }
     },
     {
@@ -10098,8 +10142,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 912,
-        "recency_rank": 801
+        "popularity_rank": 913,
+        "recency_rank": 802
       }
     },
     {
@@ -10129,8 +10173,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1092,
-        "recency_rank": 1008
+        "popularity_rank": 1093,
+        "recency_rank": 1009
       }
     },
     {
@@ -10160,8 +10204,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 941,
-        "recency_rank": 848
+        "popularity_rank": 942,
+        "recency_rank": 849
       }
     },
     {
@@ -10191,8 +10235,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1055,
-        "recency_rank": 965
+        "popularity_rank": 1056,
+        "recency_rank": 966
       }
     },
     {
@@ -10222,8 +10266,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1096,
-        "recency_rank": 1012
+        "popularity_rank": 1097,
+        "recency_rank": 1013
       }
     },
     {
@@ -10253,8 +10297,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 956,
-        "recency_rank": 867
+        "popularity_rank": 957,
+        "recency_rank": 868
       }
     },
     {
@@ -10284,8 +10328,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1094,
-        "recency_rank": 1009
+        "popularity_rank": 1095,
+        "recency_rank": 1010
       }
     },
     {
@@ -10315,8 +10359,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 948,
-        "recency_rank": 1010
+        "popularity_rank": 949,
+        "recency_rank": 1011
       }
     },
     {
@@ -10346,8 +10390,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1566,
-        "recency_rank": 1522
+        "popularity_rank": 1567,
+        "recency_rank": 1523
       }
     },
     {
@@ -10377,8 +10421,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1327,
-        "recency_rank": 1262
+        "popularity_rank": 1328,
+        "recency_rank": 1263
       }
     },
     {
@@ -10408,8 +10452,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 949,
-        "recency_rank": 853
+        "popularity_rank": 950,
+        "recency_rank": 854
       }
     }
   ]
