@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:16:49.598Z",
+  "generated_at": "2026-12-02T06:49:46.264Z",
   "disclaimer": "Community catalog. Not affiliated with bendlang. Publication and file integrity do not establish compiler compatibility.",
   "packages": [
     {
@@ -1902,7 +1902,7 @@
       "description": "Official formatting-only language server (full document, no diagnostics).",
       "category": "editors",
       "source": "git",
-      "stars": 26085,
+      "stars": 26118,
       "import": null
     },
     {
@@ -2208,7 +2208,7 @@
       "description": "Native process orchestration with bounded logs and typed Jev decisions, preserving provider JSON, refusals, and provenance, with opt-in image references and long context; version 0.8.1 requires Bend 2.0.38 when building from source.",
       "category": "tools",
       "source": "git",
-      "stars": 2,
+      "stars": 3,
       "import": null
     },
     {
@@ -2590,7 +2590,7 @@
       "description": "Official development-only proof cache for --check-only using Bun; run the uncached compiler and --verdict before submission or merge.",
       "category": "tools",
       "source": "git",
-      "stars": 26085,
+      "stars": 26118,
       "import": null
     },
     {
@@ -2787,7 +2787,7 @@
       "description": "Installs verified Bend release archives on Linux and macOS (nix profile install github:bendlang/bend).",
       "category": "packaging",
       "source": "git",
-      "stars": 26085,
+      "stars": 26118,
       "import": null
     },
     {
@@ -2798,7 +2798,7 @@
       "description": "Language guide, also printed by bend guide.",
       "category": "learning",
       "source": "git",
-      "stars": 26085,
+      "stars": 26118,
       "import": null
     },
     {
@@ -2985,7 +2985,7 @@
       "description": "2D game plus a proof the player cannot win.",
       "category": "demos",
       "source": "git",
-      "stars": 26085,
+      "stars": 26118,
       "import": null
     },
     {
@@ -2996,7 +2996,7 @@
       "description": "3D boss-fight demo.",
       "category": "demos",
       "source": "git",
-      "stars": 26085,
+      "stars": 26118,
       "import": null
     },
     {
@@ -3007,7 +3007,7 @@
       "description": "Deterministic multiplayer networking example.",
       "category": "demos",
       "source": "git",
-      "stars": 26085,
+      "stars": 26118,
       "import": null
     },
     {
