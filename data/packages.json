@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:49:46.264Z",
+  "generated_at": "2026-12-03T06:50:12.946Z",
   "disclaimer": "Community catalog. Not affiliated with bendlang. Publication and file integrity do not establish compiler compatibility.",
   "packages": [
     {
@@ -1550,7 +1550,7 @@
       "name": "MailBend",
       "repo": "albertc71/MailBend",
       "url": "https://github.com/albertc71/MailBend",
-      "description": "IMAP/SMTP connector for AI agents with a CLI and MCP server; its mail-safety rules are proved laws, a Rust helper handles TLS, and it pins Bend 2.0.35.",
+      "description": "Linux IMAP/SMTP connector for AI agents with a CLI and MCP server, kernel-checked pure mail-policy laws, and Rust TLS helpers; password login only, with iCloud live-tested; pins Bend 2.0.35.",
       "category": "packages",
       "source": "git",
       "stars": 0,
@@ -1801,7 +1801,7 @@
       "name": "bend-arrow",
       "repo": "Cameron-Lyons/bend-arrow",
       "url": "https://github.com/Cameron-Lyons/bend-arrow",
-      "description": "Table queries, Parquet read/write, and Arrow IPC streams in Bend 2.0.40, with native and PyArrow interoperability tests; SQL and Arrow type coverage are partial.",
+      "description": "Table queries, Parquet read/write, and Arrow IPC streams in Bend 2.0.40, with native and PyArrow interoperability tests; the query engine and database format are library-specific, and SQL and interchange type coverage are partial.",
       "category": "packages",
       "source": "git",
       "stars": 0,
@@ -1902,7 +1902,7 @@
       "description": "Official formatting-only language server (full document, no diagnostics).",
       "category": "editors",
       "source": "git",
-      "stars": 26118,
+      "stars": 26146,
       "import": null
     },
     {
@@ -2292,7 +2292,7 @@
       "name": "PedroVIOliv/bend-crater",
       "repo": "PedroVIOliv/bend-crater",
       "url": "https://github.com/PedroVIOliv/bend-crater",
-      "description": "Hub package type-checking matrix across Bend releases; records errors, timeouts, and missing dependencies.",
+      "description": "Hub package type-checking matrix for Bend releases from 2.0.8 onward (live matrix); records errors, timeouts, unsafe annotations, and missing dependencies, not runtime compatibility.",
       "category": "tools",
       "source": "git",
       "stars": 0,
@@ -2339,7 +2339,7 @@
       "description": "Zed development extension with Tree-sitter highlighting and a bundled compiler-backed language server.",
       "category": "editors",
       "source": "git",
-      "stars": 3,
+      "stars": 4,
       "import": null
     },
     {
@@ -2413,7 +2413,7 @@
       "name": "bend-lint",
       "repo": "MattCozendey/bend-lint",
       "url": "https://github.com/MattCozendey/bend-lint",
-      "description": "Checker-backed linter and formatter with Bend rule programs and performance diagnostics; uses Bun and an automatically downloaded tested compiler. Windows uses a Bend fork; most fixes need --fix-dangerously.",
+      "description": "Checker-backed linter and formatter with Bend rule programs and performance diagnostics; requires Bun 1.4.3 and downloads its tested compiler. Windows uses a Bend fork; --fix applies only proved fixes, while --fix-dangerously can change behaviour.",
       "category": "tools",
       "source": "git",
       "stars": 3,
@@ -2482,7 +2482,7 @@
       "description": "Mac menu-bar and phone companion for monitoring and routing terminal coding-agent sessions, with a Bend 2 routing core and proved safety laws; requires Apple Silicon and Bend 2.0.37.",
       "category": "tools",
       "source": "git",
-      "stars": 12,
+      "stars": 14,
       "import": null
     },
     {
@@ -2590,7 +2590,7 @@
       "description": "Official development-only proof cache for --check-only using Bun; run the uncached compiler and --verdict before submission or merge.",
       "category": "tools",
       "source": "git",
-      "stars": 26118,
+      "stars": 26146,
       "import": null
     },
     {
@@ -2715,6 +2715,17 @@
       "import": null
     },
     {
+      "id": "awesome-bend-fpga-d64b5268",
+      "name": "bend-fpga",
+      "repo": "pfrommerd/bend-fpga",
+      "url": "https://github.com/pfrommerd/bend-fpga",
+      "description": "Experimental hardware DSL, Verilog compiler, and IEEE 1364 simulator in Bend, with a counter and LC4 testbeds; the end-to-end compiler correctness theorem is still open.",
+      "category": "tools",
+      "source": "git",
+      "stars": 0,
+      "import": null
+    },
+    {
       "id": "nicolas-bend2-nix",
       "name": "nicolas-abril/bend2-nix",
       "repo": "nicolas-abril/bend2-nix",
@@ -2787,7 +2798,7 @@
       "description": "Installs verified Bend release archives on Linux and macOS (nix profile install github:bendlang/bend).",
       "category": "packaging",
       "source": "git",
-      "stars": 26118,
+      "stars": 26146,
       "import": null
     },
     {
@@ -2798,7 +2809,7 @@
       "description": "Language guide, also printed by bend guide.",
       "category": "learning",
       "source": "git",
-      "stars": 26118,
+      "stars": 26146,
       "import": null
     },
     {
@@ -2916,7 +2927,7 @@
       "name": "Bend 2 proof workflow",
       "repo": "",
       "url": "https://builtwithbend.com/blog/bend-2-proof-workflow",
-      "description": "Worked example with positive and negative controls, tested with Bend 2.0.39 on Linux x86-64; the ordinary checker accepted the proof, but the separate kernel verdict failed.",
+      "description": "Worked example with positive and negative controls on Linux x86-64; the ordinary checker passed but the kernel verdict failed on Bend 2.0.39, whereas the 21 November retest passed both on Bend 2.0.40.",
       "category": "learning",
       "source": "git",
       "stars": null,
@@ -2978,6 +2989,39 @@
       "import": null
     },
     {
+      "id": "awesome-bend-2-editor-tools-c5243558",
+      "name": "Bend 2 editor tools",
+      "repo": "",
+      "url": "https://builtwithbend.com/blog/bend-2-editor-tools",
+      "description": "Source-reviewed comparison of editor extensions and standalone LSP, distinguishing installed and bundled compilers; October and November reviews, not a hands-on compatibility test.",
+      "category": "learning",
+      "source": "git",
+      "stars": null,
+      "import": null
+    },
+    {
+      "id": "awesome-aoc-bend-2026-16fdc554",
+      "name": "aoc-bend-2026",
+      "repo": "JosePedroDias/aoc-bend-2026",
+      "url": "https://github.com/JosePedroDias/aoc-bend-2026",
+      "description": "Advent of Code exercises with daily proof gates, a pure drawing library, and practical language notes and runnable examples; an ongoing learning project with AI-assisted solutions.",
+      "category": "learning",
+      "source": "git",
+      "stars": 0,
+      "import": null
+    },
+    {
+      "id": "awesome-project-elastica-f7539376",
+      "name": "Project Elastica",
+      "repo": "larok00/project-elastica",
+      "url": "https://github.com/larok00/project-elastica",
+      "description": "Early Project Euler solutions in Bend 2 with separate laws, proofs, and a shared repeatable CPU timing harness.",
+      "category": "learning",
+      "source": "git",
+      "stars": 0,
+      "import": null
+    },
+    {
       "id": "awesome-winning-is-impossible-27e09706",
       "name": "Winning Is Impossible",
       "repo": "bendlang/bend",
@@ -2985,7 +3029,7 @@
       "description": "2D game plus a proof the player cannot win.",
       "category": "demos",
       "source": "git",
-      "stars": 26118,
+      "stars": 26146,
       "import": null
     },
     {
@@ -2996,7 +3040,7 @@
       "description": "3D boss-fight demo.",
       "category": "demos",
       "source": "git",
-      "stars": 26118,
+      "stars": 26146,
       "import": null
     },
     {
@@ -3007,7 +3051,7 @@
       "description": "Deterministic multiplayer networking example.",
       "category": "demos",
       "source": "git",
-      "stars": 26118,
+      "stars": 26146,
       "import": null
     },
     {
@@ -3468,6 +3512,17 @@
       "category": "demos",
       "source": "git",
       "stars": 0,
+      "import": null
+    },
+    {
+      "id": "awesome-terrarium-b1f69786",
+      "name": "Terrarium",
+      "repo": "antomanc/terrarium",
+      "url": "https://github.com/antomanc/terrarium",
+      "description": "Voxel wallpapers generated from GitHub activity, with shared Bend scene logic for native and browser rendering and checked discrete lighting laws; geometry, colours, and the separate kernel verdict are not covered.",
+      "category": "demos",
+      "source": "git",
+      "stars": 1,
       "import": null
     },
     {
