@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:50:12.946Z",
+  "generated_at": "2026-12-04T06:59:17.189Z",
   "disclaimer": "Community catalog. Not affiliated with bendlang. Publication and file integrity do not establish compiler compatibility.",
   "packages": [
     {
@@ -728,7 +728,7 @@
       "description": "Independently published Bend 2 packages for codecs, collections, networking, storage, cryptography, services, proto3 codecs with typed protoc generation, and binary64 soft-float. Bytes import bend-kit-bytes@0.3.3.0/bytes.bend; HTTP import bend-kit-http@0.38.5.0/http.bend. The alpha project requires Bend 2.0.38 or newer and Bun 1.4.2 on macOS or Linux (including WSL); use the dependency pins of the receiving package when passing typed values; laws do not cover the C or JavaScript host effects.",
       "category": "packages",
       "source": "hub",
-      "stars": 17,
+      "stars": 18,
       "import": "import bend-kit-bytes@0.3.3.0/bytes.bend as Bytes",
       "additional_imports": [
         {
@@ -1880,7 +1880,7 @@
       "description": "Tree-sitter grammar with highlight, symbol, and indent queries.",
       "category": "editors",
       "source": "git",
-      "stars": 3,
+      "stars": 2,
       "import": null
     },
     {
@@ -1902,7 +1902,7 @@
       "description": "Official formatting-only language server (full document, no diagnostics).",
       "category": "editors",
       "source": "git",
-      "stars": 26146,
+      "stars": 26171,
       "import": null
     },
     {
@@ -2590,7 +2590,7 @@
       "description": "Official development-only proof cache for --check-only using Bun; run the uncached compiler and --verdict before submission or merge.",
       "category": "tools",
       "source": "git",
-      "stars": 26146,
+      "stars": 26171,
       "import": null
     },
     {
@@ -2711,7 +2711,7 @@
       "description": "Terminal AI chat with a persistent binary summary tree, local tools and subagents, using Claude Code or API-backed providers; the Nix build pins upstream Bend 2 and targets Linux x86-64 and ARM64.",
       "category": "tools",
       "source": "git",
-      "stars": 0,
+      "stars": 1,
       "import": null
     },
     {
@@ -2720,6 +2720,17 @@
       "repo": "pfrommerd/bend-fpga",
       "url": "https://github.com/pfrommerd/bend-fpga",
       "description": "Experimental hardware DSL, Verilog compiler, and IEEE 1364 simulator in Bend, with a counter and LC4 testbeds; the end-to-end compiler correctness theorem is still open.",
+      "category": "tools",
+      "source": "git",
+      "stars": 0,
+      "import": null
+    },
+    {
+      "id": "awesome-bend-vk8s-6223f2bf",
+      "name": "bend-vk8s",
+      "repo": "chenhunghan/bend-vk8s",
+      "url": "https://github.com/chenhunghan/bend-vk8s",
+      "description": "Kubernetes cluster runner and virtual-cluster syncer written in Bend, with microVM and Linux native modes, published conformance logs, and macOS and Linux builds.",
       "category": "tools",
       "source": "git",
       "stars": 0,
@@ -2798,7 +2809,7 @@
       "description": "Installs verified Bend release archives on Linux and macOS (nix profile install github:bendlang/bend).",
       "category": "packaging",
       "source": "git",
-      "stars": 26146,
+      "stars": 26171,
       "import": null
     },
     {
@@ -2809,7 +2820,7 @@
       "description": "Language guide, also printed by bend guide.",
       "category": "learning",
       "source": "git",
-      "stars": 26146,
+      "stars": 26171,
       "import": null
     },
     {
@@ -3022,6 +3033,17 @@
       "import": null
     },
     {
+      "id": "awesome-bend-2-map-lookup-5890841b",
+      "name": "Bend 2 map lookup",
+      "repo": "",
+      "url": "https://builtwithbend.com/blog/bend-2-map-lookup",
+      "description": "Worked example distinguishing an absent map key from a stored zero with Map.has and Map.get, tested on Bend 2.0.40; the database comparison reviews the documented API, not persistence at runtime.",
+      "category": "learning",
+      "source": "git",
+      "stars": null,
+      "import": null
+    },
+    {
       "id": "awesome-winning-is-impossible-27e09706",
       "name": "Winning Is Impossible",
       "repo": "bendlang/bend",
@@ -3029,7 +3051,7 @@
       "description": "2D game plus a proof the player cannot win.",
       "category": "demos",
       "source": "git",
-      "stars": 26146,
+      "stars": 26171,
       "import": null
     },
     {
@@ -3040,7 +3062,7 @@
       "description": "3D boss-fight demo.",
       "category": "demos",
       "source": "git",
-      "stars": 26146,
+      "stars": 26171,
       "import": null
     },
     {
@@ -3051,7 +3073,7 @@
       "description": "Deterministic multiplayer networking example.",
       "category": "demos",
       "source": "git",
-      "stars": 26146,
+      "stars": 26171,
       "import": null
     },
     {
@@ -3523,6 +3545,17 @@
       "category": "demos",
       "source": "git",
       "stars": 1,
+      "import": null
+    },
+    {
+      "id": "awesome-gaudium-8c2f3686",
+      "name": "Gaudium",
+      "repo": "Josephur/Gaudium",
+      "url": "https://github.com/Josephur/Gaudium",
+      "description": "Experimental Intel Gaudi 2 inference engine with a Rust host and a Bend 2 decision core for resource accounting and request routing; proofs cover the core, not the device kernels.",
+      "category": "demos",
+      "source": "git",
+      "stars": 0,
       "import": null
     },
     {
