@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:42:26.858Z",
+  "generated_at": "2026-12-11T07:50:56.671Z",
   "disclaimer": "Community catalog. Not affiliated with bendlang. Publication and file integrity do not establish compiler compatibility.",
   "packages": [
     {
@@ -30,8 +30,8 @@
         "owner": "jkbennitt"
       },
       "hub_stats": {
-        "popularity_rank": 181,
-        "recency_rank": 72
+        "popularity_rank": 209,
+        "recency_rank": 100
       },
       "hub": {
         "name": "unified-nsga-iii",
@@ -95,8 +95,8 @@
         "owner": "gouveags"
       },
       "hub_stats": {
-        "popularity_rank": 1465,
-        "recency_rank": 1389
+        "popularity_rank": 1493,
+        "recency_rank": 1417
       },
       "hub": {
         "name": "bend-openai-sdk",
@@ -126,8 +126,8 @@
         "owner": "gouveags"
       },
       "hub_stats": {
-        "popularity_rank": 1411,
-        "recency_rank": 1388
+        "popularity_rank": 1439,
+        "recency_rank": 1416
       },
       "hub": {
         "name": "bend-anthropic-sdk",
@@ -157,8 +157,8 @@
         "owner": "777genius"
       },
       "hub_stats": {
-        "popularity_rank": 1389,
-        "recency_rank": 1740
+        "popularity_rank": 1417,
+        "recency_rank": 1768
       },
       "hub": {
         "name": "bend-encoding",
@@ -188,8 +188,8 @@
         "owner": "777genius"
       },
       "hub_stats": {
-        "popularity_rank": 1381,
-        "recency_rank": 1743
+        "popularity_rank": 1409,
+        "recency_rank": 1771
       },
       "hub": {
         "name": "bend-scanner",
@@ -222,8 +222,8 @@
             "owner": ""
           },
           "hub_stats": {
-            "popularity_rank": 1717,
-            "recency_rank": 1712
+            "popularity_rank": 1745,
+            "recency_rank": 1740
           }
         }
       ],
@@ -237,8 +237,8 @@
         ]
       },
       "hub_stats": {
-        "popularity_rank": 1461,
-        "recency_rank": 1386
+        "popularity_rank": 1489,
+        "recency_rank": 1414
       },
       "hub": {
         "name": "bend-datetime",
@@ -268,8 +268,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 403,
-        "recency_rank": 548
+        "popularity_rank": 431,
+        "recency_rank": 576
       },
       "hub": {
         "name": "shake",
@@ -300,8 +300,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1742,
-        "recency_rank": 1738
+        "popularity_rank": 1770,
+        "recency_rank": 1766
       }
     },
     {
@@ -321,8 +321,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1660,
-        "recency_rank": 1629
+        "popularity_rank": 1688,
+        "recency_rank": 1657
       }
     },
     {
@@ -342,8 +342,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1732,
-        "recency_rank": 1728
+        "popularity_rank": 1760,
+        "recency_rank": 1756
       }
     },
     {
@@ -363,8 +363,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 482,
-        "recency_rank": 539
+        "popularity_rank": 510,
+        "recency_rank": 567
       },
       "hub": {
         "name": "emerging-eztoml",
@@ -398,8 +398,8 @@
         ]
       },
       "hub_stats": {
-        "popularity_rank": 399,
-        "recency_rank": 540
+        "popularity_rank": 427,
+        "recency_rank": 568
       },
       "hub": {
         "name": "ezjson",
@@ -430,8 +430,8 @@
         "owner": "FabianVegaA"
       },
       "hub_stats": {
-        "popularity_rank": 759,
-        "recency_rank": 701
+        "popularity_rank": 787,
+        "recency_rank": 729
       },
       "hub": {
         "name": "mylsm-lsm-store",
@@ -483,8 +483,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 395,
-        "recency_rank": 543
+        "popularity_rank": 423,
+        "recency_rank": 571
       },
       "hub": {
         "name": "ezhttp",
@@ -515,8 +515,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 581,
-        "recency_rank": 545
+        "popularity_rank": 610,
+        "recency_rank": 573
       },
       "hub": {
         "name": "emerging-ezaudio",
@@ -547,8 +547,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 579,
-        "recency_rank": 542
+        "popularity_rank": 608,
+        "recency_rank": 570
       },
       "hub": {
         "name": "emerging-ezimg",
@@ -579,8 +579,8 @@
         "owner": "Giulio2002"
       },
       "hub_stats": {
-        "popularity_rank": 1388,
-        "recency_rank": 1396
+        "popularity_rank": 1416,
+        "recency_rank": 1424
       },
       "hub": {
         "name": "bend-collections",
@@ -610,8 +610,8 @@
         "owner": "MuhDur"
       },
       "hub_stats": {
-        "popularity_rank": 359,
-        "recency_rank": 289
+        "popularity_rank": 387,
+        "recency_rank": 317
       },
       "hub": {
         "name": "bend-mathlib",
@@ -642,8 +642,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1604,
-        "recency_rank": 1555
+        "popularity_rank": 1632,
+        "recency_rank": 1583
       }
     },
     {
@@ -663,8 +663,8 @@
         "owner": "Lorenzobattistela"
       },
       "hub_stats": {
-        "popularity_rank": 1683,
-        "recency_rank": 1677
+        "popularity_rank": 1711,
+        "recency_rank": 1705
       },
       "hub": {
         "name": "bend-tensors",
@@ -716,8 +716,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1684,
-        "recency_rank": 1679
+        "popularity_rank": 1712,
+        "recency_rank": 1707
       }
     },
     {
@@ -740,8 +740,8 @@
             "owner": "paymog"
           },
           "hub_stats": {
-            "popularity_rank": 73,
-            "recency_rank": 14
+            "popularity_rank": 102,
+            "recency_rank": 42
           },
           "hub": {
             "name": "bend-kit-http",
@@ -763,8 +763,8 @@
         "owner": "paymog"
       },
       "hub_stats": {
-        "popularity_rank": 107,
-        "recency_rank": 54
+        "popularity_rank": 3,
+        "recency_rank": 82
       },
       "hub": {
         "name": "bend-kit-bytes",
@@ -798,8 +798,8 @@
             "owner": "PedroAVJ"
           },
           "hub_stats": {
-            "popularity_rank": 1568,
-            "recency_rank": 1506
+            "popularity_rank": 1596,
+            "recency_rank": 1534
           },
           "hub": {
             "name": "near-v-framework",
@@ -820,8 +820,8 @@
         "owner": "PedroAVJ"
       },
       "hub_stats": {
-        "popularity_rank": 1469,
-        "recency_rank": 1605
+        "popularity_rank": 1497,
+        "recency_rank": 1633
       },
       "hub": {
         "name": "near-architecture",
@@ -862,8 +862,8 @@
         "owner": "nbardy"
       },
       "hub_stats": {
-        "popularity_rank": 1679,
-        "recency_rank": 1671
+        "popularity_rank": 1707,
+        "recency_rank": 1699
       },
       "hub": {
         "name": "bend-lawful-stdlib",
@@ -893,8 +893,8 @@
         "owner": "FabianVegaA"
       },
       "hub_stats": {
-        "popularity_rank": 1590,
-        "recency_rank": 1537
+        "popularity_rank": 1618,
+        "recency_rank": 1565
       },
       "hub": {
         "name": "ber-core-store",
@@ -924,8 +924,8 @@
         "owner": "costamatheus97"
       },
       "hub_stats": {
-        "popularity_rank": 1629,
-        "recency_rank": 1584
+        "popularity_rank": 1657,
+        "recency_rank": 1612
       },
       "hub": {
         "name": "bend-parallel",
@@ -955,8 +955,8 @@
         "owner": "nohzafk"
       },
       "hub_stats": {
-        "popularity_rank": 1380,
-        "recency_rank": 1320
+        "popularity_rank": 1408,
+        "recency_rank": 1348
       },
       "hub": {
         "name": "bend-schema-lib",
@@ -986,8 +986,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1623,
-        "recency_rank": 1580
+        "popularity_rank": 1651,
+        "recency_rank": 1608
       }
     },
     {
@@ -1007,8 +1007,8 @@
         "owner": "subtleGradient"
       },
       "hub_stats": {
-        "popularity_rank": 1371,
-        "recency_rank": 1552
+        "popularity_rank": 1399,
+        "recency_rank": 1580
       },
       "hub": {
         "name": "bend-over-sqlite",
@@ -1038,8 +1038,8 @@
         "owner": "LucasGois1"
       },
       "hub_stats": {
-        "popularity_rank": 1459,
-        "recency_rank": 1384
+        "popularity_rank": 1487,
+        "recency_rank": 1412
       },
       "hub": {
         "name": "bend-trace-context",
@@ -1069,8 +1069,8 @@
         "owner": "nohzafk"
       },
       "hub_stats": {
-        "popularity_rank": 1474,
-        "recency_rank": 1397
+        "popularity_rank": 1502,
+        "recency_rank": 1425
       },
       "hub": {
         "name": "bend-csv-parser",
@@ -1125,8 +1125,8 @@
             "owner": "nuxyel"
           },
           "hub_stats": {
-            "popularity_rank": 372,
-            "recency_rank": 303
+            "popularity_rank": 400,
+            "recency_rank": 331
           },
           "hub": {
             "name": "bend-ml-tensor-gpu",
@@ -1149,8 +1149,8 @@
             "owner": "nuxyel"
           },
           "hub_stats": {
-            "popularity_rank": 603,
-            "recency_rank": 764
+            "popularity_rank": 631,
+            "recency_rank": 792
           },
           "hub": {
             "name": "bend-ml-binary-read",
@@ -1171,8 +1171,8 @@
         "owner": "nuxyel"
       },
       "hub_stats": {
-        "popularity_rank": 156,
-        "recency_rank": 304
+        "popularity_rank": 185,
+        "recency_rank": 332
       },
       "hub": {
         "name": "bend-ml-tensor-array",
@@ -1203,8 +1203,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1390,
-        "recency_rank": 1326
+        "popularity_rank": 1418,
+        "recency_rank": 1354
       }
     },
     {
@@ -1268,8 +1268,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1391,
-        "recency_rank": 1327
+        "popularity_rank": 1419,
+        "recency_rank": 1355
       }
     },
     {
@@ -1336,8 +1336,8 @@
             "owner": "Kaz9487"
           },
           "hub_stats": {
-            "popularity_rank": 481,
-            "recency_rank": 444
+            "popularity_rank": 509,
+            "recency_rank": 472
           },
           "hub": {
             "name": "stelliferous",
@@ -1359,8 +1359,8 @@
         "owner": "Kaz9487"
       },
       "hub_stats": {
-        "popularity_rank": 481,
-        "recency_rank": 444
+        "popularity_rank": 509,
+        "recency_rank": 472
       },
       "hub": {
         "name": "stelliferous",
@@ -1391,8 +1391,8 @@
         "owner": "Genarito"
       },
       "hub_stats": {
-        "popularity_rank": 1272,
-        "recency_rank": 1205
+        "popularity_rank": 1300,
+        "recency_rank": 1233
       },
       "hub": {
         "name": "bend-edit-distance",
@@ -1433,8 +1433,8 @@
         "owner": "aaaxn"
       },
       "hub_stats": {
-        "popularity_rank": 1245,
-        "recency_rank": 1182
+        "popularity_rank": 1273,
+        "recency_rank": 1210
       },
       "hub": {
         "name": "bendtorch-core",
@@ -1464,8 +1464,8 @@
         "owner": "ScottMoore0"
       },
       "hub_stats": {
-        "popularity_rank": 849,
-        "recency_rank": 890
+        "popularity_rank": 877,
+        "recency_rank": 918
       },
       "hub": {
         "name": "bend-osdev-bytes",
@@ -1498,8 +1498,8 @@
             "owner": "nicolas-abril"
           },
           "hub_stats": {
-            "popularity_rank": 37,
-            "recency_rank": 25
+            "popularity_rank": 43,
+            "recency_rank": 53
           },
           "hub": {
             "name": "gralha-ustar",
@@ -1521,8 +1521,8 @@
         "owner": "nicolas-abril"
       },
       "hub_stats": {
-        "popularity_rank": 731,
-        "recency_rank": 934
+        "popularity_rank": 759,
+        "recency_rank": 962
       },
       "hub": {
         "name": "gralha-text-scan",
@@ -1574,8 +1574,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1741,
-        "recency_rank": 1737
+        "popularity_rank": 1769,
+        "recency_rank": 1765
       }
     },
     {
@@ -1595,8 +1595,8 @@
         "owner": "aaaxn"
       },
       "hub_stats": {
-        "popularity_rank": 1070,
-        "recency_rank": 1119
+        "popularity_rank": 1098,
+        "recency_rank": 1147
       },
       "hub": {
         "name": "bend-visgraph",
@@ -1626,8 +1626,8 @@
         "owner": "adeerkhan"
       },
       "hub_stats": {
-        "popularity_rank": 885,
-        "recency_rank": 1105
+        "popularity_rank": 913,
+        "recency_rank": 1133
       },
       "hub": {
         "name": "mlbend-huggingface",
@@ -1657,8 +1657,8 @@
         "owner": "adeerkhan"
       },
       "hub_stats": {
-        "popularity_rank": 1071,
-        "recency_rank": 989
+        "popularity_rank": 1099,
+        "recency_rank": 1017
       },
       "hub": {
         "name": "mlbend-datasets",
@@ -1688,8 +1688,8 @@
         "owner": "adeerkhan"
       },
       "hub_stats": {
-        "popularity_rank": 1036,
-        "recency_rank": 1106
+        "popularity_rank": 1064,
+        "recency_rank": 1134
       },
       "hub": {
         "name": "mlbend-metrics",
@@ -1741,8 +1741,8 @@
         "owner": "nuxyel"
       },
       "hub_stats": {
-        "popularity_rank": 483,
-        "recency_rank": 667
+        "popularity_rank": 511,
+        "recency_rank": 695
       },
       "hub": {
         "name": "bendtorch",
@@ -1783,8 +1783,8 @@
         "owner": "jonasporto"
       },
       "hub_stats": {
-        "popularity_rank": 101,
-        "recency_rank": 49
+        "popularity_rank": 130,
+        "recency_rank": 77
       },
       "hub": {
         "name": "element-html",
@@ -1859,8 +1859,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 576,
-        "recency_rank": 537
+        "popularity_rank": 605,
+        "recency_rank": 565
       },
       "hub": {
         "name": "bolt",
@@ -1904,7 +1904,7 @@
       "description": "Official formatting-only language server (full document, no diagnostics).",
       "category": "editors",
       "source": "git",
-      "stars": 26271,
+      "stars": 26288,
       "import": null
     },
     {
@@ -1968,8 +1968,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 484,
-        "recency_rank": 546
+        "popularity_rank": 512,
+        "recency_rank": 574
       },
       "hub": {
         "name": "snap",
@@ -2000,8 +2000,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1735,
-        "recency_rank": 1731
+        "popularity_rank": 1763,
+        "recency_rank": 1759
       }
     },
     {
@@ -2285,8 +2285,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1624,
-        "recency_rank": 1581
+        "popularity_rank": 1652,
+        "recency_rank": 1609
       }
     },
     {
@@ -2374,7 +2374,7 @@
       "description": "Rust language server with navigation, completion, diagnostics, and formatting; version 0.7.1 supports multiple compiler diagnostics on verified Bend 2.0.37-2.0.40 builds across macOS, Linux, and Windows on x86_64 and ARM64, and 2.0.32-2.0.36 on Apple Silicon macOS. Windows enhanced checks need a native source build; other compiler builds use CLI diagnostics. Bend and optional bend-lint are installed separately.",
       "category": "editors",
       "source": "git",
-      "stars": 2,
+      "stars": 3,
       "import": null
     },
     {
@@ -2537,8 +2537,8 @@
         "owner": "viridale"
       },
       "hub_stats": {
-        "popularity_rank": 767,
-        "recency_rank": 709
+        "popularity_rank": 795,
+        "recency_rank": 737
       },
       "hub": {
         "name": "cli",
@@ -2592,7 +2592,7 @@
       "description": "Official development-only proof cache for --check-only using Bun; run the uncached compiler and --verdict before submission or merge.",
       "category": "tools",
       "source": "git",
-      "stars": 26271,
+      "stars": 26288,
       "import": null
     },
     {
@@ -2757,7 +2757,7 @@
       "description": "Nix flake that builds Bend from pinned upstream source.",
       "category": "packaging",
       "source": "git",
-      "stars": 2,
+      "stars": 1,
       "import": null
     },
     {
@@ -2788,8 +2788,8 @@
         "owner": "noah-emp"
       },
       "hub_stats": {
-        "popularity_rank": 574,
-        "recency_rank": 535
+        "popularity_rank": 603,
+        "recency_rank": 563
       },
       "hub": {
         "name": "ezx",
@@ -2822,7 +2822,7 @@
       "description": "Installs verified Bend release archives on Linux and macOS (nix profile install github:bendlang/bend).",
       "category": "packaging",
       "source": "git",
-      "stars": 26271,
+      "stars": 26288,
       "import": null
     },
     {
@@ -2833,7 +2833,7 @@
       "description": "Language guide, also printed by bend guide.",
       "category": "learning",
       "source": "git",
-      "stars": 26271,
+      "stars": 26288,
       "import": null
     },
     {
@@ -3079,6 +3079,17 @@
       "import": null
     },
     {
+      "id": "awesome-holy-trinity-testing-230ed34f",
+      "name": "Holy Trinity Testing",
+      "repo": "Eris-Margeta/holy-trinity-testing",
+      "url": "https://github.com/Eris-Margeta/holy-trinity-testing",
+      "description": "Formal-methods tutorial and CLI combining TLA+, Lean 4, and Bend 2; its WAL replay example uses Bend 2.0.40, concrete crash scenarios, a prediction table checked against Python tests, and a deliberately broken model. Uses the ordinary checker, not a kernel verdict.",
+      "category": "learning",
+      "source": "git",
+      "stars": 3,
+      "import": null
+    },
+    {
       "id": "awesome-winning-is-impossible-27e09706",
       "name": "Winning Is Impossible",
       "repo": "bendlang/bend",
@@ -3086,7 +3097,7 @@
       "description": "2D game plus a proof the player cannot win.",
       "category": "demos",
       "source": "git",
-      "stars": 26271,
+      "stars": 26288,
       "import": null
     },
     {
@@ -3097,7 +3108,7 @@
       "description": "3D boss-fight demo.",
       "category": "demos",
       "source": "git",
-      "stars": 26271,
+      "stars": 26288,
       "import": null
     },
     {
@@ -3108,7 +3119,7 @@
       "description": "Deterministic multiplayer networking example.",
       "category": "demos",
       "source": "git",
-      "stars": 26271,
+      "stars": 26288,
       "import": null
     },
     {
@@ -3425,8 +3436,8 @@
         "owner": "nuxyel"
       },
       "hub_stats": {
-        "popularity_rank": 690,
-        "recency_rank": 652
+        "popularity_rank": 718,
+        "recency_rank": 680
       },
       "hub": {
         "name": "bend-ml-llama",
@@ -3590,7 +3601,7 @@
       "description": "Experimental Intel Gaudi 2 inference engine with a Rust host and a Bend 2 decision core for resource accounting and request routing; proofs cover the core, not the device kernels.",
       "category": "demos",
       "source": "git",
-      "stars": 3,
+      "stars": 4,
       "import": null
     },
     {
@@ -3632,8 +3643,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1736,
-        "recency_rank": 1732
+        "popularity_rank": 1764,
+        "recency_rank": 1760
       }
     },
     {
@@ -3653,8 +3664,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1737,
-        "recency_rank": 1733
+        "popularity_rank": 1765,
+        "recency_rank": 1761
       }
     },
     {
@@ -3674,8 +3685,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1774,
-        "recency_rank": 1772
+        "popularity_rank": 1802,
+        "recency_rank": 1800
       }
     },
     {
@@ -3695,8 +3706,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1733,
-        "recency_rank": 1729
+        "popularity_rank": 1761,
+        "recency_rank": 1757
       }
     },
     {
@@ -3716,8 +3727,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1802,
-        "recency_rank": 1802
+        "popularity_rank": 1830,
+        "recency_rank": 1830
       }
     },
     {
@@ -3737,8 +3748,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1780,
-        "recency_rank": 1778
+        "popularity_rank": 1808,
+        "recency_rank": 1806
       }
     },
     {
@@ -3758,8 +3769,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1747,
-        "recency_rank": 1745
+        "popularity_rank": 1775,
+        "recency_rank": 1773
       }
     },
     {
@@ -3779,8 +3790,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1760,
-        "recency_rank": 1758
+        "popularity_rank": 1788,
+        "recency_rank": 1786
       }
     },
     {
@@ -3800,8 +3811,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1764,
-        "recency_rank": 1762
+        "popularity_rank": 1792,
+        "recency_rank": 1790
       }
     },
     {
@@ -3821,8 +3832,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1825,
-        "recency_rank": 1825
+        "popularity_rank": 1853,
+        "recency_rank": 1853
       }
     },
     {
@@ -3842,8 +3853,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1819,
-        "recency_rank": 1819
+        "popularity_rank": 1847,
+        "recency_rank": 1847
       }
     },
     {
@@ -3863,8 +3874,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1716,
-        "recency_rank": 1790
+        "popularity_rank": 1744,
+        "recency_rank": 1818
       }
     },
     {
@@ -3884,8 +3895,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1773,
-        "recency_rank": 1771
+        "popularity_rank": 1801,
+        "recency_rank": 1799
       }
     },
     {
@@ -3917,8 +3928,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1670,
-        "recency_rank": 1658
+        "popularity_rank": 1698,
+        "recency_rank": 1686
       }
     },
     {
@@ -3939,8 +3950,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1615,
-        "recency_rank": 1568
+        "popularity_rank": 1643,
+        "recency_rank": 1596
       }
     },
     {
@@ -3961,8 +3972,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1606,
-        "recency_rank": 1557
+        "popularity_rank": 1634,
+        "recency_rank": 1585
       }
     },
     {
@@ -3983,8 +3994,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1608,
-        "recency_rank": 1559
+        "popularity_rank": 1636,
+        "recency_rank": 1587
       }
     },
     {
@@ -4005,8 +4016,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1403,
-        "recency_rank": 1561
+        "popularity_rank": 1431,
+        "recency_rank": 1589
       }
     },
     {
@@ -4027,8 +4038,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1610,
-        "recency_rank": 1563
+        "popularity_rank": 1638,
+        "recency_rank": 1591
       }
     },
     {
@@ -4049,8 +4060,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1578,
-        "recency_rank": 1525
+        "popularity_rank": 1606,
+        "recency_rank": 1553
       }
     },
     {
@@ -4071,8 +4082,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1579,
-        "recency_rank": 1526
+        "popularity_rank": 1607,
+        "recency_rank": 1554
       }
     },
     {
@@ -4093,8 +4104,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1586,
-        "recency_rank": 1533
+        "popularity_rank": 1614,
+        "recency_rank": 1561
       }
     },
     {
@@ -4115,8 +4126,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1584,
-        "recency_rank": 1531
+        "popularity_rank": 1612,
+        "recency_rank": 1559
       }
     },
     {
@@ -4137,8 +4148,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1587,
-        "recency_rank": 1534
+        "popularity_rank": 1615,
+        "recency_rank": 1562
       }
     },
     {
@@ -4159,8 +4170,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1557,
-        "recency_rank": 1492
+        "popularity_rank": 1585,
+        "recency_rank": 1520
       }
     },
     {
@@ -4181,8 +4192,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1556,
-        "recency_rank": 1491
+        "popularity_rank": 1584,
+        "recency_rank": 1519
       }
     },
     {
@@ -4203,8 +4214,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1453,
-        "recency_rank": 1381
+        "popularity_rank": 1481,
+        "recency_rank": 1409
       }
     },
     {
@@ -4225,8 +4236,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1458,
-        "recency_rank": 1383
+        "popularity_rank": 1486,
+        "recency_rank": 1411
       }
     },
     {
@@ -4247,8 +4258,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1408,
-        "recency_rank": 1340
+        "popularity_rank": 1436,
+        "recency_rank": 1368
       }
     },
     {
@@ -4269,8 +4280,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1400,
-        "recency_rank": 1334
+        "popularity_rank": 1428,
+        "recency_rank": 1362
       }
     },
     {
@@ -4291,8 +4302,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1351,
-        "recency_rank": 1281
+        "popularity_rank": 1379,
+        "recency_rank": 1309
       }
     },
     {
@@ -4313,8 +4324,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1128,
-        "recency_rank": 1039
+        "popularity_rank": 1157,
+        "recency_rank": 1067
       }
     },
     {
@@ -4335,8 +4346,8 @@
         "owner": ""
       },
       "hub_stats": {
-        "popularity_rank": 1027,
-        "recency_rank": 937
+        "popularity_rank": 1055,
+        "recency_rank": 965
       }
     },
     {
@@ -4366,8 +4377,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1441,
-        "recency_rank": 1458
+        "popularity_rank": 1469,
+        "recency_rank": 1486
       }
     },
     {
@@ -4397,8 +4408,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 702,
-        "recency_rank": 663
+        "popularity_rank": 730,
+        "recency_rank": 691
       }
     },
     {
@@ -4428,8 +4439,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1470,
-        "recency_rank": 1391
+        "popularity_rank": 1498,
+        "recency_rank": 1419
       }
     },
     {
@@ -4459,8 +4470,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1413,
-        "recency_rank": 1394
+        "popularity_rank": 1441,
+        "recency_rank": 1422
       }
     },
     {
@@ -4490,8 +4501,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1369,
-        "recency_rank": 1392
+        "popularity_rank": 1397,
+        "recency_rank": 1420
       }
     },
     {
@@ -4521,8 +4532,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1414,
-        "recency_rank": 1395
+        "popularity_rank": 1442,
+        "recency_rank": 1423
       }
     },
     {
@@ -4552,8 +4563,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 701,
-        "recency_rank": 668
+        "popularity_rank": 729,
+        "recency_rank": 696
       }
     },
     {
@@ -4583,8 +4594,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 333,
-        "recency_rank": 259
+        "popularity_rank": 361,
+        "recency_rank": 287
       }
     },
     {
@@ -4614,8 +4625,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 550,
-        "recency_rank": 603
+        "popularity_rank": 578,
+        "recency_rank": 631
       }
     },
     {
@@ -4645,8 +4656,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 703,
-        "recency_rank": 660
+        "popularity_rank": 731,
+        "recency_rank": 688
       }
     },
     {
@@ -4676,8 +4687,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 699,
-        "recency_rank": 658
+        "popularity_rank": 727,
+        "recency_rank": 686
       }
     },
     {
@@ -4707,8 +4718,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 700,
-        "recency_rank": 659
+        "popularity_rank": 728,
+        "recency_rank": 687
       }
     },
     {
@@ -4738,8 +4749,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 721,
-        "recency_rank": 677
+        "popularity_rank": 749,
+        "recency_rank": 705
       }
     },
     {
@@ -4769,8 +4780,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 233,
-        "recency_rank": 125
+        "popularity_rank": 261,
+        "recency_rank": 153
       }
     },
     {
@@ -4800,8 +4811,70 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1104,
-        "recency_rank": 1266
+        "popularity_rank": 1132,
+        "recency_rank": 1294
+      }
+    },
+    {
+      "id": "hub-bend-kit-base58",
+      "name": "bend-kit-base58",
+      "repo": "",
+      "url": "https://hub.bend-lang.com/n/bend-kit-base58",
+      "description": "Base58 with the Bitcoin alphabet, for addresses, WIF keys, and extended keys, with proven round trips. Source: https://github.com/paymog/bend-kit/tree/main/base58",
+      "category": "packages",
+      "source": "hub",
+      "stars": null,
+      "import": "import bend-kit-base58@0.1.0.1/publish.bend as Publish",
+      "publication": {
+        "package": "bend-kit-base58@0.1.0.1",
+        "hash": "0x60e46720aff40d72f996bffcc38640f4",
+        "entry": "publish.bend",
+        "owner": "paymog"
+      },
+      "hub": {
+        "name": "bend-kit-base58",
+        "owner": "paymog",
+        "latest": {
+          "version": "0.1.0.1",
+          "hash": "0x60e46720aff40d72f996bffcc38640f4",
+          "entry": "publish.bend",
+          "description": "Base58 with the Bitcoin alphabet, for addresses, WIF keys, and extended keys, with proven round trips. Source: https://github.com/paymog/bend-kit/tree/main/base58"
+        }
+      },
+      "hub_stats": {
+        "popularity_rank": 12,
+        "recency_rank": 22
+      }
+    },
+    {
+      "id": "hub-bend-kit-bech32",
+      "name": "bend-kit-bech32",
+      "repo": "",
+      "url": "https://hub.bend-lang.com/n/bend-kit-bech32",
+      "description": "Bech32 and Bech32m (BIP173, BIP350) for SegWit and Taproot addresses, with proven round trip and canonical decode. Source: https://github.com/paymog/bend-kit/tree/main/bech32",
+      "category": "packages",
+      "source": "hub",
+      "stars": null,
+      "import": "import bend-kit-bech32@0.1.0.1/publish.bend as Publish",
+      "publication": {
+        "package": "bend-kit-bech32@0.1.0.1",
+        "hash": "0x8a07af159232f1d81d0ad791a8354c9c",
+        "entry": "publish.bend",
+        "owner": "paymog"
+      },
+      "hub": {
+        "name": "bend-kit-bech32",
+        "owner": "paymog",
+        "latest": {
+          "version": "0.1.0.1",
+          "hash": "0x8a07af159232f1d81d0ad791a8354c9c",
+          "entry": "publish.bend",
+          "description": "Bech32 and Bech32m (BIP173, BIP350) for SegWit and Taproot addresses, with proven round trip and canonical decode. Source: https://github.com/paymog/bend-kit/tree/main/bech32"
+        }
+      },
+      "hub_stats": {
+        "popularity_rank": 13,
+        "recency_rank": 23
       }
     },
     {
@@ -4831,8 +4904,39 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1512,
-        "recency_rank": 1434
+        "popularity_rank": 1540,
+        "recency_rank": 1462
+      }
+    },
+    {
+      "id": "hub-bend-kit-bitcoin",
+      "name": "bend-kit-bitcoin",
+      "repo": "",
+      "url": "https://hub.bend-lang.com/n/bend-kit-bitcoin",
+      "description": "Bitcoin transactions: legacy and SegWit (BIP144) serialization with proven round trip and canonical parse, txid, wtxid, BIP143/BIP341 sighashes, PSBT, addresses, and BIP39 mnemonics. Source: https://github.com/paymog/bend-kit/tree/main/bitcoin",
+      "category": "packages",
+      "source": "hub",
+      "stars": null,
+      "import": "import bend-kit-bitcoin@0.1.5.0/bitcoin.bend as Bitcoin",
+      "publication": {
+        "package": "bend-kit-bitcoin@0.1.5.0",
+        "hash": "0xd8f78d43ad6dce1ec2db1281435eb7a0",
+        "entry": "bitcoin.bend",
+        "owner": "paymog"
+      },
+      "hub": {
+        "name": "bend-kit-bitcoin",
+        "owner": "paymog",
+        "latest": {
+          "version": "0.1.5.0",
+          "hash": "0xd8f78d43ad6dce1ec2db1281435eb7a0",
+          "entry": "bitcoin.bend",
+          "description": "Bitcoin transactions: legacy and SegWit (BIP144) serialization with proven round trip and canonical parse, txid, wtxid, BIP143/BIP341 sighashes, PSBT, addresses, and BIP39 mnemonics. Source: https://github.com/paymog/bend-kit/tree/main/bitcoin"
+        }
+      },
+      "hub_stats": {
+        "popularity_rank": 58,
+        "recency_rank": 5
       }
     },
     {
@@ -4862,8 +4966,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 49,
-        "recency_rank": 160
+        "popularity_rank": 62,
+        "recency_rank": 188
       }
     },
     {
@@ -4893,8 +4997,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 270,
-        "recency_rank": 413
+        "popularity_rank": 298,
+        "recency_rank": 441
       }
     },
     {
@@ -4924,8 +5028,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 190,
-        "recency_rank": 80
+        "popularity_rank": 218,
+        "recency_rank": 108
       }
     },
     {
@@ -4955,8 +5059,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 104,
-        "recency_rank": 53
+        "popularity_rank": 133,
+        "recency_rank": 81
       }
     },
     {
@@ -4968,10 +5072,10 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import bend-kit-collections@0.1.6.0/collections.bend as Collections",
+      "import": "import bend-kit-collections@0.3.0.0/collections.bend as Collections",
       "publication": {
-        "package": "bend-kit-collections@0.1.6.0",
-        "hash": "0x10ceb446702f8ba914f62333f225a11e",
+        "package": "bend-kit-collections@0.3.0.0",
+        "hash": "0x9723178d6eb34ef44894f6d6656cab71",
         "entry": "collections.bend",
         "owner": "paymog"
       },
@@ -4979,15 +5083,15 @@
         "name": "bend-kit-collections",
         "owner": "paymog",
         "latest": {
-          "version": "0.1.6.0",
-          "hash": "0x10ceb446702f8ba914f62333f225a11e",
+          "version": "0.3.0.0",
+          "hash": "0x9723178d6eb34ef44894f6d6656cab71",
           "entry": "collections.bend",
           "description": "Generic collections: maps, a vector, a deque and a priority queue. Source: https://github.com/paymog/bend-kit/tree/main/collections"
         }
       },
       "hub_stats": {
-        "popularity_rank": 11,
-        "recency_rank": 452
+        "popularity_rank": 69,
+        "recency_rank": 13
       }
     },
     {
@@ -5017,8 +5121,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 256,
-        "recency_rank": 151
+        "popularity_rank": 284,
+        "recency_rank": 179
       }
     },
     {
@@ -5048,8 +5152,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 858,
-        "recency_rank": 1289
+        "popularity_rank": 886,
+        "recency_rank": 1317
       }
     },
     {
@@ -5061,10 +5165,10 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import bend-kit-crdt@0.2.3.5/crdt.bend as Crdt",
+      "import": "import bend-kit-crdt@0.2.3.6/crdt.bend as Crdt",
       "publication": {
-        "package": "bend-kit-crdt@0.2.3.5",
-        "hash": "0xaed47fe6c1288088c52ed417cfd20f16",
+        "package": "bend-kit-crdt@0.2.3.6",
+        "hash": "0x295194e8f7031f725fc982125441e608",
         "entry": "crdt.bend",
         "owner": "paymog"
       },
@@ -5072,15 +5176,15 @@
         "name": "bend-kit-crdt",
         "owner": "paymog",
         "latest": {
-          "version": "0.2.3.5",
-          "hash": "0xaed47fe6c1288088c52ed417cfd20f16",
+          "version": "0.2.3.6",
+          "hash": "0x295194e8f7031f725fc982125441e608",
           "entry": "crdt.bend",
           "description": "Replicated data types: grow-only and positive-negative counters with proved merges. Source: https://github.com/paymog/bend-kit/tree/main/crdt"
         }
       },
       "hub_stats": {
-        "popularity_rank": 255,
-        "recency_rank": 149
+        "popularity_rank": 74,
+        "recency_rank": 18
       }
     },
     {
@@ -5092,10 +5196,10 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import bend-kit-crypto@0.2.2.2/crypto.bend as Crypto",
+      "import": "import bend-kit-crypto@0.2.3.0/crypto.bend as Crypto",
       "publication": {
-        "package": "bend-kit-crypto@0.2.2.2",
-        "hash": "0xcf01954bfd429a5caf3bc264b85d149c",
+        "package": "bend-kit-crypto@0.2.3.0",
+        "hash": "0x97bb17111c93eca25ae1256eefaad125",
         "entry": "crypto.bend",
         "owner": "paymog"
       },
@@ -5103,15 +5207,15 @@
         "name": "bend-kit-crypto",
         "owner": "paymog",
         "latest": {
-          "version": "0.2.2.2",
-          "hash": "0xcf01954bfd429a5caf3bc264b85d149c",
+          "version": "0.2.3.0",
+          "hash": "0x97bb17111c93eca25ae1256eefaad125",
           "entry": "crypto.bend",
           "description": "Digests, HMAC, HKDF, PBKDF2, scrypt, AEAD, and RSA and ECDSA signatures through OpenSSL 3 libcrypto, plus OS secure random bytes. Source: https://github.com/paymog/bend-kit/tree/main/crypto"
         }
       },
       "hub_stats": {
-        "popularity_rank": 176,
-        "recency_rank": 864
+        "popularity_rank": 18,
+        "recency_rank": 7
       }
     },
     {
@@ -5123,10 +5227,10 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import bend-kit-csv@0.3.0.3/csv.bend as Csv",
+      "import": "import bend-kit-csv@0.3.0.4/csv.bend as Csv",
       "publication": {
-        "package": "bend-kit-csv@0.3.0.3",
-        "hash": "0xff8f06d48726346db34459acafd342d7",
+        "package": "bend-kit-csv@0.3.0.4",
+        "hash": "0x23a07bd70899e9301c257dd7747672f5",
         "entry": "csv.bend",
         "owner": "paymog"
       },
@@ -5134,15 +5238,15 @@
         "name": "bend-kit-csv",
         "owner": "paymog",
         "latest": {
-          "version": "0.3.0.3",
-          "hash": "0xff8f06d48726346db34459acafd342d7",
+          "version": "0.3.0.4",
+          "hash": "0x23a07bd70899e9301c257dd7747672f5",
           "entry": "csv.bend",
           "description": "CSV (RFC 4180) over bytes: a record cursor, a whole-document parse, and an encoder. Source: https://github.com/paymog/bend-kit/tree/main/csv"
         }
       },
       "hub_stats": {
-        "popularity_rank": 264,
-        "recency_rank": 169
+        "popularity_rank": 65,
+        "recency_rank": 12
       }
     },
     {
@@ -5172,8 +5276,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 33,
-        "recency_rank": 104
+        "popularity_rank": 39,
+        "recency_rank": 132
       }
     },
     {
@@ -5203,8 +5307,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 3,
-        "recency_rank": 164
+        "popularity_rank": 4,
+        "recency_rank": 192
       }
     },
     {
@@ -5234,8 +5338,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 234,
-        "recency_rank": 126
+        "popularity_rank": 262,
+        "recency_rank": 154
       }
     },
     {
@@ -5265,8 +5369,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 105,
-        "recency_rank": 436
+        "popularity_rank": 134,
+        "recency_rank": 464
       }
     },
     {
@@ -5296,8 +5400,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 16,
-        "recency_rank": 163
+        "popularity_rank": 20,
+        "recency_rank": 191
       }
     },
     {
@@ -5327,8 +5431,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1269,
-        "recency_rank": 1521
+        "popularity_rank": 1297,
+        "recency_rank": 1549
       }
     },
     {
@@ -5358,8 +5462,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 444,
-        "recency_rank": 388
+        "popularity_rank": 472,
+        "recency_rank": 416
       }
     },
     {
@@ -5389,8 +5493,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 32,
-        "recency_rank": 82
+        "popularity_rank": 38,
+        "recency_rank": 110
       }
     },
     {
@@ -5420,8 +5524,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 30,
-        "recency_rank": 157
+        "popularity_rank": 35,
+        "recency_rank": 185
       }
     },
     {
@@ -5451,8 +5555,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 69,
-        "recency_rank": 11
+        "popularity_rank": 98,
+        "recency_rank": 39
       }
     },
     {
@@ -5482,8 +5586,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 918,
-        "recency_rank": 1520
+        "popularity_rank": 946,
+        "recency_rank": 1548
       }
     },
     {
@@ -5513,8 +5617,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 35,
-        "recency_rank": 20
+        "popularity_rank": 41,
+        "recency_rank": 48
       }
     },
     {
@@ -5544,8 +5648,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 108,
-        "recency_rank": 55
+        "popularity_rank": 136,
+        "recency_rank": 83
       }
     },
     {
@@ -5575,8 +5679,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 99,
-        "recency_rank": 47
+        "popularity_rank": 128,
+        "recency_rank": 75
       }
     },
     {
@@ -5606,8 +5710,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 154,
-        "recency_rank": 463
+        "popularity_rank": 149,
+        "recency_rank": 491
       }
     },
     {
@@ -5637,8 +5741,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 184,
-        "recency_rank": 74
+        "popularity_rank": 212,
+        "recency_rank": 102
       }
     },
     {
@@ -5668,8 +5772,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 98,
-        "recency_rank": 46
+        "popularity_rank": 127,
+        "recency_rank": 74
       }
     },
     {
@@ -5699,8 +5803,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 253,
-        "recency_rank": 147
+        "popularity_rank": 281,
+        "recency_rank": 175
       }
     },
     {
@@ -5708,30 +5812,30 @@
       "name": "bend-kit-multipart",
       "repo": "",
       "url": "https://hub.bend-lang.com/n/bend-kit-multipart",
-      "description": "multipart/form-data (RFC 7578): an encoder with a secure random boundary and a streaming decoder over Bytes. Source: https://github.com/paymog/bend-kit/tree/main/multipart",
+      "description": "multipart/form-data (RFC 7578): encode and stream-decode over Bytes. Source: https://github.com/paymog/bend-kit/tree/main/multipart",
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import bend-kit-multipart@0.3.0.4/multipart.bend as Multipart",
+      "import": "import bend-kit-multipart@0.4.1.0/publish.bend as Publish",
       "publication": {
-        "package": "bend-kit-multipart@0.3.0.4",
-        "hash": "0x1e5aae537df7033bc4332af70158a057",
-        "entry": "multipart.bend",
+        "package": "bend-kit-multipart@0.4.1.0",
+        "hash": "0x2a49dc2b8e024c334df80537531b01df",
+        "entry": "publish.bend",
         "owner": "paymog"
       },
       "hub": {
         "name": "bend-kit-multipart",
         "owner": "paymog",
         "latest": {
-          "version": "0.3.0.4",
-          "hash": "0x1e5aae537df7033bc4332af70158a057",
-          "entry": "multipart.bend",
-          "description": "multipart/form-data (RFC 7578): an encoder with a secure random boundary and a streaming decoder over Bytes. Source: https://github.com/paymog/bend-kit/tree/main/multipart"
+          "version": "0.4.1.0",
+          "hash": "0x2a49dc2b8e024c334df80537531b01df",
+          "entry": "publish.bend",
+          "description": "multipart/form-data (RFC 7578): encode and stream-decode over Bytes. Source: https://github.com/paymog/bend-kit/tree/main/multipart"
         }
       },
       "hub_stats": {
-        "popularity_rank": 263,
-        "recency_rank": 165
+        "popularity_rank": 59,
+        "recency_rank": 6
       }
     },
     {
@@ -5761,8 +5865,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1515,
-        "recency_rank": 1439
+        "popularity_rank": 1543,
+        "recency_rank": 1467
       }
     },
     {
@@ -5792,8 +5896,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 124,
-        "recency_rank": 86
+        "popularity_rank": 153,
+        "recency_rank": 114
       }
     },
     {
@@ -5823,8 +5927,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 114,
-        "recency_rank": 59
+        "popularity_rank": 142,
+        "recency_rank": 87
       }
     },
     {
@@ -5854,8 +5958,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1080,
-        "recency_rank": 1546
+        "popularity_rank": 1108,
+        "recency_rank": 1574
       }
     },
     {
@@ -5885,8 +5989,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 197,
-        "recency_rank": 90
+        "popularity_rank": 225,
+        "recency_rank": 118
       }
     },
     {
@@ -5916,8 +6020,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 206,
-        "recency_rank": 101
+        "popularity_rank": 234,
+        "recency_rank": 129
       }
     },
     {
@@ -5947,8 +6051,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 175,
-        "recency_rank": 70
+        "popularity_rank": 204,
+        "recency_rank": 98
       }
     },
     {
@@ -5978,8 +6082,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 261,
-        "recency_rank": 159
+        "popularity_rank": 289,
+        "recency_rank": 187
       }
     },
     {
@@ -6009,8 +6113,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 254,
-        "recency_rank": 148
+        "popularity_rank": 282,
+        "recency_rank": 176
       }
     },
     {
@@ -6040,8 +6144,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1085,
-        "recency_rank": 1303
+        "popularity_rank": 1113,
+        "recency_rank": 1331
       }
     },
     {
@@ -6071,8 +6175,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 207,
-        "recency_rank": 102
+        "popularity_rank": 235,
+        "recency_rank": 130
       }
     },
     {
@@ -6084,10 +6188,10 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import bend-kit-regex@0.10.0.3/regex.bend as Regex",
+      "import": "import bend-kit-regex@0.11.0.1/regex.bend as Regex",
       "publication": {
-        "package": "bend-kit-regex@0.10.0.3",
-        "hash": "0x0a8a19092447b41ee79b75c814107bc7",
+        "package": "bend-kit-regex@0.11.0.1",
+        "hash": "0xfbf7b84f598dd7438d398865e24a433f",
         "entry": "regex.bend",
         "owner": "paymog"
       },
@@ -6095,15 +6199,15 @@
         "name": "bend-kit-regex",
         "owner": "paymog",
         "latest": {
-          "version": "0.10.0.3",
-          "hash": "0x0a8a19092447b41ee79b75c814107bc7",
+          "version": "0.11.0.1",
+          "hash": "0xfbf7b84f598dd7438d398865e24a433f",
           "entry": "regex.bend",
           "description": "Linear-time regular expressions: RE2 syntax, Pike VM, capture groups. Source: https://github.com/paymog/bend-kit/tree/main/regex"
         }
       },
       "hub_stats": {
-        "popularity_rank": 56,
-        "recency_rank": 1
+        "popularity_rank": 64,
+        "recency_rank": 11
       }
     },
     {
@@ -6115,26 +6219,26 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": null,
+      "import": "import bend-kit-resources@0.1.0.1/resources.bend as Resources",
       "publication": {
-        "package": "bend-kit-resources@0.1.0.0",
-        "hash": "0x8ef64648a1ae4481382be5e5ce2a9fc8",
-        "entry": null,
+        "package": "bend-kit-resources@0.1.0.1",
+        "hash": "0x42ccf781b5402dc205fe40b5b1c781d9",
+        "entry": "resources.bend",
         "owner": "paymog"
       },
       "hub": {
         "name": "bend-kit-resources",
         "owner": "paymog",
         "latest": {
-          "version": "0.1.0.0",
-          "hash": "0x8ef64648a1ae4481382be5e5ce2a9fc8",
-          "entry": null,
+          "version": "0.1.0.1",
+          "hash": "0x42ccf781b5402dc205fe40b5b1c781d9",
+          "entry": "resources.bend",
           "description": "Bounded capacity pools with affine reservations: reserve, release, split, and combine."
         }
       },
       "hub_stats": {
-        "popularity_rank": 742,
-        "recency_rank": 1317
+        "popularity_rank": 73,
+        "recency_rank": 17
       }
     },
     {
@@ -6164,8 +6268,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 182,
-        "recency_rank": 848
+        "popularity_rank": 210,
+        "recency_rank": 876
       }
     },
     {
@@ -6177,26 +6281,26 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": null,
+      "import": "import bend-kit-router@0.2.0.1/router.bend as Router",
       "publication": {
-        "package": "bend-kit-router@0.2.0.0",
-        "hash": "0x9606cc4b1afb0de13a7da7c0f6fc3a82",
-        "entry": null,
+        "package": "bend-kit-router@0.2.0.1",
+        "hash": "0x0f4c90ca7b38fcb135001407d071eb2c",
+        "entry": "router.bend",
         "owner": "paymog"
       },
       "hub": {
         "name": "bend-kit-router",
         "owner": "paymog",
         "latest": {
-          "version": "0.2.0.0",
-          "hash": "0x9606cc4b1afb0de13a7da7c0f6fc3a82",
-          "entry": null,
+          "version": "0.2.0.1",
+          "hash": "0x0f4c90ca7b38fcb135001407d071eb2c",
+          "entry": "router.bend",
           "description": "Prepared HTTP routes with exact paths, validated registration, and path-first method selection. Source: https://github.com/paymog/bend-kit/tree/main/router"
         }
       },
       "hub_stats": {
-        "popularity_rank": 958,
-        "recency_rank": 1370
+        "popularity_rank": 60,
+        "recency_rank": 8
       }
     },
     {
@@ -6226,8 +6330,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 78,
-        "recency_rank": 18
+        "popularity_rank": 107,
+        "recency_rank": 46
       }
     },
     {
@@ -6239,10 +6343,10 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import bend-kit-scheduler@0.4.4.0/scheduler.bend as Scheduler",
+      "import": "import bend-kit-scheduler@0.5.0.0/scheduler.bend as Scheduler",
       "publication": {
-        "package": "bend-kit-scheduler@0.4.4.0",
-        "hash": "0xea5958c4b1eace15f18f0607b2d582f0",
+        "package": "bend-kit-scheduler@0.5.0.0",
+        "hash": "0x805a3ecd5716c7624514e40f21af5d40",
         "entry": "scheduler.bend",
         "owner": "paymog"
       },
@@ -6250,15 +6354,15 @@
         "name": "bend-kit-scheduler",
         "owner": "paymog",
         "latest": {
-          "version": "0.4.4.0",
-          "hash": "0xea5958c4b1eace15f18f0607b2d582f0",
+          "version": "0.5.0.0",
+          "hash": "0x805a3ecd5716c7624514e40f21af5d40",
           "entry": "scheduler.bend",
           "description": "Pure deadline queues and bounded fixed-rate/fixed-delay recurrence over exact clock ticks."
         }
       },
       "hub_stats": {
-        "popularity_rank": 31,
-        "recency_rank": 403
+        "popularity_rank": 72,
+        "recency_rank": 16
       }
     },
     {
@@ -6288,8 +6392,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 187,
-        "recency_rank": 77
+        "popularity_rank": 215,
+        "recency_rank": 105
       }
     },
     {
@@ -6319,8 +6423,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 177,
-        "recency_rank": 71
+        "popularity_rank": 205,
+        "recency_rank": 99
       }
     },
     {
@@ -6350,8 +6454,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 236,
-        "recency_rank": 129
+        "popularity_rank": 264,
+        "recency_rank": 157
       }
     },
     {
@@ -6381,8 +6485,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 192,
-        "recency_rank": 83
+        "popularity_rank": 220,
+        "recency_rank": 111
       }
     },
     {
@@ -6412,8 +6516,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 210,
-        "recency_rank": 103
+        "popularity_rank": 238,
+        "recency_rank": 131
       }
     },
     {
@@ -6425,10 +6529,10 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import bend-kit-tar@0.3.0.3/tar.bend as Tar",
+      "import": "import bend-kit-tar@0.3.0.4/tar.bend as Tar",
       "publication": {
-        "package": "bend-kit-tar@0.3.0.3",
-        "hash": "0xca891e69639533341ba7ff9e767b9df8",
+        "package": "bend-kit-tar@0.3.0.4",
+        "hash": "0x270918a112d8d0c44312380f880b1fd1",
         "entry": "tar.bend",
         "owner": "paymog"
       },
@@ -6436,15 +6540,15 @@
         "name": "bend-kit-tar",
         "owner": "paymog",
         "latest": {
-          "version": "0.3.0.3",
-          "hash": "0xca891e69639533341ba7ff9e767b9df8",
+          "version": "0.3.0.4",
+          "hash": "0x270918a112d8d0c44312380f880b1fd1",
           "entry": "tar.bend",
           "description": "tar archives (POSIX ustar with PAX path and size records) of regular files and directories over Bytes. Source: https://github.com/paymog/bend-kit/tree/main/tar"
         }
       },
       "hub_stats": {
-        "popularity_rank": 262,
-        "recency_rank": 162
+        "popularity_rank": 71,
+        "recency_rank": 15
       }
     },
     {
@@ -6474,8 +6578,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 257,
-        "recency_rank": 153
+        "popularity_rank": 285,
+        "recency_rank": 181
       }
     },
     {
@@ -6505,8 +6609,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 235,
-        "recency_rank": 128
+        "popularity_rank": 263,
+        "recency_rank": 156
       }
     },
     {
@@ -6536,8 +6640,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 18,
-        "recency_rank": 110
+        "popularity_rank": 22,
+        "recency_rank": 138
       }
     },
     {
@@ -6567,8 +6671,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 126,
-        "recency_rank": 212
+        "popularity_rank": 155,
+        "recency_rank": 240
       }
     },
     {
@@ -6598,8 +6702,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1131,
-        "recency_rank": 1596
+        "popularity_rank": 1134,
+        "recency_rank": 1624
       }
     },
     {
@@ -6611,26 +6715,26 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": null,
+      "import": "import bend-kit-url@0.4.2.0/url.bend as Url",
       "publication": {
-        "package": "bend-kit-url@0.4.1.0",
-        "hash": "0x1f2d80f53f971b16c6de6a65cb1918ae",
-        "entry": null,
+        "package": "bend-kit-url@0.4.2.0",
+        "hash": "0x1faa3a37f3ee9c9d4bd49a89c7013e77",
+        "entry": "url.bend",
         "owner": "paymog"
       },
       "hub": {
         "name": "bend-kit-url",
         "owner": "paymog",
         "latest": {
-          "version": "0.4.1.0",
-          "hash": "0x1f2d80f53f971b16c6de6a65cb1918ae",
-          "entry": null,
+          "version": "0.4.2.0",
+          "hash": "0x1faa3a37f3ee9c9d4bd49a89c7013e77",
+          "entry": "url.bend",
           "description": "URL parsing, resolution, and percent-encoding (RFC 3986). Source: https://github.com/paymog/bend-kit/tree/main/url"
         }
       },
       "hub_stats": {
-        "popularity_rank": 882,
-        "recency_rank": 1501
+        "popularity_rank": 63,
+        "recency_rank": 10
       }
     },
     {
@@ -6660,8 +6764,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 186,
-        "recency_rank": 76
+        "popularity_rank": 214,
+        "recency_rank": 104
       }
     },
     {
@@ -6691,8 +6795,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 222,
-        "recency_rank": 111
+        "popularity_rank": 250,
+        "recency_rank": 139
       }
     },
     {
@@ -6722,8 +6826,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 26,
-        "recency_rank": 113
+        "popularity_rank": 31,
+        "recency_rank": 141
       }
     },
     {
@@ -6753,8 +6857,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 84,
-        "recency_rank": 22
+        "popularity_rank": 113,
+        "recency_rank": 50
       }
     },
     {
@@ -6784,8 +6888,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 342,
-        "recency_rank": 272
+        "popularity_rank": 370,
+        "recency_rank": 300
       }
     },
     {
@@ -6815,8 +6919,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 12,
-        "recency_rank": 517
+        "popularity_rank": 15,
+        "recency_rank": 545
       }
     },
     {
@@ -6846,8 +6950,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1038,
-        "recency_rank": 946
+        "popularity_rank": 1066,
+        "recency_rank": 974
       }
     },
     {
@@ -6877,8 +6981,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 60,
-        "recency_rank": 3
+        "popularity_rank": 90,
+        "recency_rank": 31
       }
     },
     {
@@ -6908,8 +7012,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1681,
-        "recency_rank": 1674
+        "popularity_rank": 1709,
+        "recency_rank": 1702
       }
     },
     {
@@ -6939,8 +7043,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1421,
-        "recency_rank": 1352
+        "popularity_rank": 1449,
+        "recency_rank": 1380
       }
     },
     {
@@ -6970,8 +7074,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1189,
-        "recency_rank": 1199
+        "popularity_rank": 1217,
+        "recency_rank": 1227
       }
     },
     {
@@ -7001,8 +7105,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 791,
-        "recency_rank": 984
+        "popularity_rank": 819,
+        "recency_rank": 1012
       }
     },
     {
@@ -7032,8 +7136,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1341,
-        "recency_rank": 1354
+        "popularity_rank": 1369,
+        "recency_rank": 1382
       }
     },
     {
@@ -7063,8 +7167,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 371,
-        "recency_rank": 302
+        "popularity_rank": 399,
+        "recency_rank": 330
       }
     },
     {
@@ -7094,8 +7198,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 643,
-        "recency_rank": 597
+        "popularity_rank": 671,
+        "recency_rank": 625
       }
     },
     {
@@ -7125,8 +7229,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1503,
-        "recency_rank": 1660
+        "popularity_rank": 1531,
+        "recency_rank": 1688
       }
     },
     {
@@ -7156,8 +7260,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1502,
-        "recency_rank": 1650
+        "popularity_rank": 1530,
+        "recency_rank": 1678
       }
     },
     {
@@ -7187,8 +7291,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1327,
-        "recency_rank": 1664
+        "popularity_rank": 1355,
+        "recency_rank": 1692
       }
     },
     {
@@ -7218,8 +7322,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1328,
-        "recency_rank": 1651
+        "popularity_rank": 1356,
+        "recency_rank": 1679
       }
     },
     {
@@ -7249,8 +7353,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1450,
-        "recency_rank": 1661
+        "popularity_rank": 1478,
+        "recency_rank": 1689
       }
     },
     {
@@ -7280,8 +7384,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 996,
-        "recency_rank": 888
+        "popularity_rank": 1024,
+        "recency_rank": 916
       }
     },
     {
@@ -7311,8 +7415,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1130,
-        "recency_rank": 1040
+        "popularity_rank": 1159,
+        "recency_rank": 1068
       }
     },
     {
@@ -7342,8 +7446,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1057,
-        "recency_rank": 966
+        "popularity_rank": 1085,
+        "recency_rank": 994
       }
     },
     {
@@ -7373,8 +7477,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1129,
-        "recency_rank": 1124
+        "popularity_rank": 1158,
+        "recency_rank": 1152
       }
     },
     {
@@ -7404,8 +7508,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1241,
-        "recency_rank": 1176
+        "popularity_rank": 1269,
+        "recency_rank": 1204
       }
     },
     {
@@ -7435,8 +7539,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1030,
-        "recency_rank": 941
+        "popularity_rank": 1058,
+        "recency_rank": 969
       }
     },
     {
@@ -7466,8 +7570,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 888,
-        "recency_rank": 969
+        "popularity_rank": 916,
+        "recency_rank": 997
       }
     },
     {
@@ -7497,8 +7601,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1029,
-        "recency_rank": 940
+        "popularity_rank": 1057,
+        "recency_rank": 968
       }
     },
     {
@@ -7528,8 +7632,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1202,
-        "recency_rank": 1175
+        "popularity_rank": 1230,
+        "recency_rank": 1203
       }
     },
     {
@@ -7559,8 +7663,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1028,
-        "recency_rank": 939
+        "popularity_rank": 1056,
+        "recency_rank": 967
       }
     },
     {
@@ -7590,8 +7694,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1152,
-        "recency_rank": 1177
+        "popularity_rank": 1180,
+        "recency_rank": 1205
       }
     },
     {
@@ -7621,8 +7725,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 925,
-        "recency_rank": 938
+        "popularity_rank": 953,
+        "recency_rank": 966
       }
     },
     {
@@ -7652,8 +7756,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 857,
-        "recency_rank": 964
+        "popularity_rank": 885,
+        "recency_rank": 992
       }
     },
     {
@@ -7683,8 +7787,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 797,
-        "recency_rank": 963
+        "popularity_rank": 825,
+        "recency_rank": 991
       }
     },
     {
@@ -7714,8 +7818,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 890,
-        "recency_rank": 1043
+        "popularity_rank": 918,
+        "recency_rank": 1071
       }
     },
     {
@@ -7745,8 +7849,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1092,
-        "recency_rank": 1128
+        "popularity_rank": 1120,
+        "recency_rank": 1156
       }
     },
     {
@@ -7776,8 +7880,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 972,
-        "recency_rank": 1041
+        "popularity_rank": 1000,
+        "recency_rank": 1069
       }
     },
     {
@@ -7807,8 +7911,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 995,
-        "recency_rank": 887
+        "popularity_rank": 1023,
+        "recency_rank": 915
       }
     },
     {
@@ -7838,8 +7942,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1090,
-        "recency_rank": 1126
+        "popularity_rank": 1118,
+        "recency_rank": 1154
       }
     },
     {
@@ -7869,8 +7973,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 973,
-        "recency_rank": 1042
+        "popularity_rank": 1001,
+        "recency_rank": 1070
       }
     },
     {
@@ -7900,8 +8004,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 796,
-        "recency_rank": 967
+        "popularity_rank": 824,
+        "recency_rank": 995
       }
     },
     {
@@ -7931,8 +8035,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 941,
-        "recency_rank": 965
+        "popularity_rank": 969,
+        "recency_rank": 993
       }
     },
     {
@@ -7962,8 +8066,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 748,
-        "recency_rank": 973
+        "popularity_rank": 776,
+        "recency_rank": 1001
       }
     },
     {
@@ -7993,8 +8097,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 750,
-        "recency_rank": 972
+        "popularity_rank": 778,
+        "recency_rank": 1000
       }
     },
     {
@@ -8024,8 +8128,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1415,
-        "recency_rank": 1553
+        "popularity_rank": 1443,
+        "recency_rank": 1581
       }
     },
     {
@@ -8055,8 +8159,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 955,
-        "recency_rank": 837
+        "popularity_rank": 983,
+        "recency_rank": 865
       }
     },
     {
@@ -8086,8 +8190,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1330,
-        "recency_rank": 1345
+        "popularity_rank": 1358,
+        "recency_rank": 1373
       }
     },
     {
@@ -8117,8 +8221,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 134,
-        "recency_rank": 268
+        "popularity_rank": 163,
+        "recency_rank": 296
       }
     },
     {
@@ -8148,8 +8252,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 149,
-        "recency_rank": 267
+        "popularity_rank": 179,
+        "recency_rank": 295
       }
     },
     {
@@ -8179,8 +8283,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 169,
-        "recency_rank": 69
+        "popularity_rank": 197,
+        "recency_rank": 97
       }
     },
     {
@@ -8210,8 +8314,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 435,
-        "recency_rank": 375
+        "popularity_rank": 463,
+        "recency_rank": 403
       }
     },
     {
@@ -8241,8 +8345,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 584,
-        "recency_rank": 679
+        "popularity_rank": 613,
+        "recency_rank": 707
       }
     },
     {
@@ -8272,8 +8376,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 719,
-        "recency_rank": 675
+        "popularity_rank": 747,
+        "recency_rank": 703
       }
     },
     {
@@ -8303,8 +8407,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1039,
-        "recency_rank": 1006
+        "popularity_rank": 1067,
+        "recency_rank": 1034
       }
     },
     {
@@ -8334,8 +8438,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 884,
-        "recency_rank": 838
+        "popularity_rank": 912,
+        "recency_rank": 866
       }
     },
     {
@@ -8365,8 +8469,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 171,
-        "recency_rank": 274
+        "popularity_rank": 199,
+        "recency_rank": 302
       }
     },
     {
@@ -8396,8 +8500,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 934,
-        "recency_rank": 945
+        "popularity_rank": 962,
+        "recency_rank": 973
       }
     },
     {
@@ -8427,8 +8531,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 788,
-        "recency_rank": 722
+        "popularity_rank": 816,
+        "recency_rank": 750
       }
     },
     {
@@ -8458,8 +8562,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 787,
-        "recency_rank": 721
+        "popularity_rank": 815,
+        "recency_rank": 749
       }
     },
     {
@@ -8489,8 +8593,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 723,
-        "recency_rank": 680
+        "popularity_rank": 751,
+        "recency_rank": 708
       }
     },
     {
@@ -8520,8 +8624,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 693,
-        "recency_rank": 723
+        "popularity_rank": 721,
+        "recency_rank": 751
       }
     },
     {
@@ -8551,8 +8655,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1279,
-        "recency_rank": 1612
+        "popularity_rank": 1307,
+        "recency_rank": 1640
       }
     },
     {
@@ -8582,8 +8686,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1116,
-        "recency_rank": 1024
+        "popularity_rank": 1145,
+        "recency_rank": 1052
       }
     },
     {
@@ -8613,8 +8717,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 711,
-        "recency_rank": 666
+        "popularity_rank": 739,
+        "recency_rank": 694
       }
     },
     {
@@ -8644,8 +8748,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 710,
-        "recency_rank": 665
+        "popularity_rank": 738,
+        "recency_rank": 693
       }
     },
     {
@@ -8675,8 +8779,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 709,
-        "recency_rank": 664
+        "popularity_rank": 737,
+        "recency_rank": 692
       }
     },
     {
@@ -8706,8 +8810,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 431,
-        "recency_rank": 368
+        "popularity_rank": 459,
+        "recency_rank": 396
       }
     },
     {
@@ -8737,8 +8841,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 130,
-        "recency_rank": 62
+        "popularity_rank": 159,
+        "recency_rank": 90
       }
     },
     {
@@ -8768,8 +8872,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 131,
-        "recency_rank": 63
+        "popularity_rank": 160,
+        "recency_rank": 91
       }
     },
     {
@@ -8799,8 +8903,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 129,
-        "recency_rank": 61
+        "popularity_rank": 158,
+        "recency_rank": 89
       }
     },
     {
@@ -8830,8 +8934,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1033,
-        "recency_rank": 944
+        "popularity_rank": 1061,
+        "recency_rank": 972
       }
     },
     {
@@ -8861,8 +8965,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 618,
-        "recency_rank": 773
+        "popularity_rank": 646,
+        "recency_rank": 801
       }
     },
     {
@@ -8892,8 +8996,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 617,
-        "recency_rank": 768
+        "popularity_rank": 645,
+        "recency_rank": 796
       }
     },
     {
@@ -8923,8 +9027,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 546,
-        "recency_rank": 728
+        "popularity_rank": 574,
+        "recency_rank": 756
       }
     },
     {
@@ -8954,8 +9058,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 102,
-        "recency_rank": 50
+        "popularity_rank": 131,
+        "recency_rank": 78
       }
     },
     {
@@ -8985,8 +9089,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 90,
-        "recency_rank": 33
+        "popularity_rank": 119,
+        "recency_rank": 61
       }
     },
     {
@@ -9016,8 +9120,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 39,
-        "recency_rank": 35
+        "popularity_rank": 45,
+        "recency_rank": 63
       }
     },
     {
@@ -9047,8 +9151,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 631,
-        "recency_rank": 757
+        "popularity_rank": 659,
+        "recency_rank": 785
       }
     },
     {
@@ -9078,8 +9182,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 100,
-        "recency_rank": 48
+        "popularity_rank": 129,
+        "recency_rank": 76
       }
     },
     {
@@ -9109,8 +9213,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 836,
-        "recency_rank": 767
+        "popularity_rank": 864,
+        "recency_rank": 795
       }
     },
     {
@@ -9140,8 +9244,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 619,
-        "recency_rank": 774
+        "popularity_rank": 647,
+        "recency_rank": 802
       }
     },
     {
@@ -9171,8 +9275,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 103,
-        "recency_rank": 52
+        "popularity_rank": 132,
+        "recency_rank": 80
       }
     },
     {
@@ -9202,8 +9306,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 91,
-        "recency_rank": 34
+        "popularity_rank": 120,
+        "recency_rank": 62
       }
     },
     {
@@ -9233,8 +9337,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 95,
-        "recency_rank": 38
+        "popularity_rank": 124,
+        "recency_rank": 66
       }
     },
     {
@@ -9264,8 +9368,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 42,
-        "recency_rank": 51
+        "popularity_rank": 48,
+        "recency_rank": 79
       }
     },
     {
@@ -9295,8 +9399,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 573,
-        "recency_rank": 772
+        "popularity_rank": 602,
+        "recency_rank": 800
       }
     },
     {
@@ -9326,8 +9430,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 616,
-        "recency_rank": 726
+        "popularity_rank": 644,
+        "recency_rank": 754
       }
     },
     {
@@ -9357,8 +9461,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 566,
-        "recency_rank": 727
+        "popularity_rank": 595,
+        "recency_rank": 755
       }
     },
     {
@@ -9388,8 +9492,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 914,
-        "recency_rank": 1025
+        "popularity_rank": 942,
+        "recency_rank": 1053
       }
     },
     {
@@ -9419,8 +9523,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 575,
-        "recency_rank": 536
+        "popularity_rank": 604,
+        "recency_rank": 564
       }
     },
     {
@@ -9450,8 +9554,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 577,
-        "recency_rank": 538
+        "popularity_rank": 606,
+        "recency_rank": 566
       }
     },
     {
@@ -9481,8 +9585,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1256,
-        "recency_rank": 1193
+        "popularity_rank": 1284,
+        "recency_rank": 1221
       }
     },
     {
@@ -9512,8 +9616,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 4,
-        "recency_rank": 30
+        "popularity_rank": 5,
+        "recency_rank": 58
       }
     },
     {
@@ -9543,8 +9647,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 821,
-        "recency_rank": 932
+        "popularity_rank": 849,
+        "recency_rank": 960
       }
     },
     {
@@ -9574,8 +9678,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 923,
-        "recency_rank": 930
+        "popularity_rank": 951,
+        "recency_rank": 958
       }
     },
     {
@@ -9605,8 +9709,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 23,
-        "recency_rank": 28
+        "popularity_rank": 27,
+        "recency_rank": 56
       }
     },
     {
@@ -9636,8 +9740,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 922,
-        "recency_rank": 929
+        "popularity_rank": 950,
+        "recency_rank": 957
       }
     },
     {
@@ -9667,8 +9771,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 22,
-        "recency_rank": 27
+        "popularity_rank": 26,
+        "recency_rank": 55
       }
     },
     {
@@ -9698,8 +9802,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 38,
-        "recency_rank": 26
+        "popularity_rank": 44,
+        "recency_rank": 54
       }
     },
     {
@@ -9729,8 +9833,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1059,
-        "recency_rank": 1116
+        "popularity_rank": 1087,
+        "recency_rank": 1144
       }
     },
     {
@@ -9760,8 +9864,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1194,
-        "recency_rank": 1115
+        "popularity_rank": 1222,
+        "recency_rank": 1143
       }
     },
     {
@@ -9791,8 +9895,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 841,
-        "recency_rank": 931
+        "popularity_rank": 869,
+        "recency_rank": 959
       }
     },
     {
@@ -9822,8 +9926,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 920,
-        "recency_rank": 927
+        "popularity_rank": 948,
+        "recency_rank": 955
       }
     },
     {
@@ -9853,8 +9957,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 921,
-        "recency_rank": 928
+        "popularity_rank": 949,
+        "recency_rank": 956
       }
     },
     {
@@ -9884,8 +9988,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 7,
-        "recency_rank": 29
+        "popularity_rank": 8,
+        "recency_rank": 57
       }
     },
     {
@@ -9915,8 +10019,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1257,
-        "recency_rank": 1194
+        "popularity_rank": 1285,
+        "recency_rank": 1222
       }
     },
     {
@@ -9946,8 +10050,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1024,
-        "recency_rank": 925
+        "popularity_rank": 1052,
+        "recency_rank": 953
       }
     },
     {
@@ -9977,8 +10081,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 87,
-        "recency_rank": 24
+        "popularity_rank": 116,
+        "recency_rank": 52
       }
     },
     {
@@ -10008,8 +10112,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 919,
-        "recency_rank": 926
+        "popularity_rank": 947,
+        "recency_rank": 954
       }
     },
     {
@@ -10039,8 +10143,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 863,
-        "recency_rank": 933
+        "popularity_rank": 891,
+        "recency_rank": 961
       }
     },
     {
@@ -10070,8 +10174,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 410,
-        "recency_rank": 380
+        "popularity_rank": 438,
+        "recency_rank": 408
       }
     },
     {
@@ -10101,8 +10205,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 409,
-        "recency_rank": 379
+        "popularity_rank": 437,
+        "recency_rank": 407
       }
     },
     {
@@ -10132,8 +10236,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 120,
-        "recency_rank": 60
+        "popularity_rank": 148,
+        "recency_rank": 88
       }
     },
     {
@@ -10163,8 +10267,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 411,
-        "recency_rank": 381
+        "popularity_rank": 439,
+        "recency_rank": 409
       }
     },
     {
@@ -10194,8 +10298,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 63,
-        "recency_rank": 6
+        "popularity_rank": 93,
+        "recency_rank": 34
       }
     },
     {
@@ -10225,8 +10329,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 66,
-        "recency_rank": 9
+        "popularity_rank": 95,
+        "recency_rank": 37
       }
     },
     {
@@ -10234,14 +10338,14 @@
       "name": "hhefesto-markdown",
       "repo": "",
       "url": "https://hub.bend-lang.com/n/hhefesto-markdown",
-      "description": "bend-md on the Bend hub: every module of it, so that an import of",
+      "description": "bend-md on the Bend hub: every module of it, so that an import of any",
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import hhefesto-markdown@1.0.0.0/Package.bend as Package",
+      "import": "import hhefesto-markdown@1.2.0.0/Package.bend as Package",
       "publication": {
-        "package": "hhefesto-markdown@1.0.0.0",
-        "hash": "0xa6a4f095f3ec4909f649f11e56aa207c",
+        "package": "hhefesto-markdown@1.2.0.0",
+        "hash": "0xdb1a48217ce90c2b3cea359bdd495c4e",
         "entry": "Package.bend",
         "owner": "hhefesto"
       },
@@ -10249,15 +10353,15 @@
         "name": "hhefesto-markdown",
         "owner": "hhefesto",
         "latest": {
-          "version": "1.0.0.0",
-          "hash": "0xa6a4f095f3ec4909f649f11e56aa207c",
+          "version": "1.2.0.0",
+          "hash": "0xdb1a48217ce90c2b3cea359bdd495c4e",
           "entry": "Package.bend",
-          "description": "bend-md on the Bend hub: every module of it, so that an import of"
+          "description": "bend-md on the Bend hub: every module of it, so that an import of any"
         }
       },
       "hub_stats": {
-        "popularity_rank": 412,
-        "recency_rank": 374
+        "popularity_rank": 55,
+        "recency_rank": 1
       }
     },
     {
@@ -10287,8 +10391,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 441,
-        "recency_rank": 383
+        "popularity_rank": 469,
+        "recency_rank": 411
       }
     },
     {
@@ -10318,8 +10422,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 208,
-        "recency_rank": 343
+        "popularity_rank": 236,
+        "recency_rank": 371
       }
     },
     {
@@ -10349,8 +10453,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 440,
-        "recency_rank": 382
+        "popularity_rank": 468,
+        "recency_rank": 410
       }
     },
     {
@@ -10380,8 +10484,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 80,
-        "recency_rank": 19
+        "popularity_rank": 109,
+        "recency_rank": 47
       }
     },
     {
@@ -10393,10 +10497,10 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import hhefesto-text@1.0.1.0/Package.bend as Package",
+      "import": "import hhefesto-text@1.1.0.0/Package.bend as Package",
       "publication": {
-        "package": "hhefesto-text@1.0.1.0",
-        "hash": "0xb11290fe1d6fdc33cbc0dc7dbbe423e4",
+        "package": "hhefesto-text@1.1.0.0",
+        "hash": "0x94b1bbc26dd43f84f84a73c8f8594930",
         "entry": "Package.bend",
         "owner": "hhefesto"
       },
@@ -10404,15 +10508,15 @@
         "name": "hhefesto-text",
         "owner": "hhefesto",
         "latest": {
-          "version": "1.0.1.0",
-          "hash": "0xb11290fe1d6fdc33cbc0dc7dbbe423e4",
+          "version": "1.1.0.0",
+          "hash": "0x94b1bbc26dd43f84f84a73c8f8594930",
           "entry": "Package.bend",
           "description": "bend-text on the Bend hub: every module of it, so that an import of any"
         }
       },
       "hub_stats": {
-        "popularity_rank": 65,
-        "recency_rank": 8
+        "popularity_rank": 30,
+        "recency_rank": 2
       }
     },
     {
@@ -10424,10 +10528,10 @@
       "category": "packages",
       "source": "hub",
       "stars": null,
-      "import": "import hhefesto-time@1.1.0.0/Package.bend as Package",
+      "import": "import hhefesto-time@1.2.0.0/Package.bend as Package",
       "publication": {
-        "package": "hhefesto-time@1.1.0.0",
-        "hash": "0xdf99b6556f6a200b682107b9456be3b6",
+        "package": "hhefesto-time@1.2.0.0",
+        "hash": "0x5373b51232bd779207e26f1299a4339a",
         "entry": "Package.bend",
         "owner": "hhefesto"
       },
@@ -10435,15 +10539,15 @@
         "name": "hhefesto-time",
         "owner": "hhefesto",
         "latest": {
-          "version": "1.1.0.0",
-          "hash": "0xdf99b6556f6a200b682107b9456be3b6",
+          "version": "1.2.0.0",
+          "hash": "0x5373b51232bd779207e26f1299a4339a",
           "entry": "Package.bend",
           "description": "bend-time on the Bend hub, so that an import of"
         }
       },
       "hub_stats": {
-        "popularity_rank": 64,
-        "recency_rank": 7
+        "popularity_rank": 57,
+        "recency_rank": 4
       }
     },
     {
@@ -10473,8 +10577,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 217,
-        "recency_rank": 344
+        "popularity_rank": 245,
+        "recency_rank": 372
       }
     },
     {
@@ -10504,8 +10608,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 557,
-        "recency_rank": 707
+        "popularity_rank": 586,
+        "recency_rank": 735
       }
     },
     {
@@ -10535,8 +10639,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 624,
-        "recency_rank": 706
+        "popularity_rank": 652,
+        "recency_rank": 734
       }
     },
     {
@@ -10566,8 +10670,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 763,
-        "recency_rank": 704
+        "popularity_rank": 791,
+        "recency_rank": 732
       }
     },
     {
@@ -10597,8 +10701,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 764,
-        "recency_rank": 705
+        "popularity_rank": 792,
+        "recency_rank": 733
       }
     },
     {
@@ -10628,8 +10732,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 527,
-        "recency_rank": 708
+        "popularity_rank": 555,
+        "recency_rank": 736
       }
     },
     {
@@ -10659,8 +10763,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 982,
-        "recency_rank": 870
+        "popularity_rank": 1010,
+        "recency_rank": 898
       }
     },
     {
@@ -10690,8 +10794,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1162,
-        "recency_rank": 1077
+        "popularity_rank": 1190,
+        "recency_rank": 1105
       }
     },
     {
@@ -10721,8 +10825,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1011,
-        "recency_rank": 917
+        "popularity_rank": 1039,
+        "recency_rank": 945
       }
     },
     {
@@ -10752,8 +10856,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1124,
-        "recency_rank": 1034
+        "popularity_rank": 1153,
+        "recency_rank": 1062
       }
     },
     {
@@ -10783,8 +10887,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1165,
-        "recency_rank": 1081
+        "popularity_rank": 1193,
+        "recency_rank": 1109
       }
     },
     {
@@ -10814,8 +10918,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1026,
-        "recency_rank": 936
+        "popularity_rank": 1054,
+        "recency_rank": 964
       }
     },
     {
@@ -10845,8 +10949,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1163,
-        "recency_rank": 1078
+        "popularity_rank": 1191,
+        "recency_rank": 1106
       }
     },
     {
@@ -10876,8 +10980,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1018,
-        "recency_rank": 1079
+        "popularity_rank": 1046,
+        "recency_rank": 1107
       }
     },
     {
@@ -10907,8 +11011,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1635,
-        "recency_rank": 1591
+        "popularity_rank": 1663,
+        "recency_rank": 1619
       }
     },
     {
@@ -10938,8 +11042,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1396,
-        "recency_rank": 1331
+        "popularity_rank": 1424,
+        "recency_rank": 1359
       }
     },
     {
@@ -10969,8 +11073,8 @@
         }
       },
       "hub_stats": {
-        "popularity_rank": 1019,
-        "recency_rank": 922
+        "popularity_rank": 1047,
+        "recency_rank": 950
       }
     }
   ]
